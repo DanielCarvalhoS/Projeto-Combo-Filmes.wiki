@@ -196,5 +196,14 @@ public class FIM : MonoBehaviour
 }
 
 ```
-- 
-- Quando apertar o botão, o jogador irá reiniciar, no Game Over é a mesma coisa. Esse código foi utilizado para todos os menus, já que eles apresentam apenas um botão.
+- No `Uptade` caso o jogador passe da distância definida, irá abrir o menu que mostra que o jogo ainda está em desenvolvimento e o timescale igualará a 0. <br>
+- Quando apertar o botão, o jogador irá reiniciar, no Game Over é a mesma coisa. Esse código foi utilizado para todos os menus, já que eles apresentam apenas um botão. <br>
+- Caso o jogador colida com o GameObject com a tag `obstáculo`, irá ativar o menu de Game Over e o timescale igualará a 0.
+
+# Vídeo
+
+https://github.com/user-attachments/assets/95bc893b-8930-400f-a54a-383ff8d069fb
+
+# Atribuição dupla
+`Daniel Carvalho:`
+`Gabriel Barbosa:` 
