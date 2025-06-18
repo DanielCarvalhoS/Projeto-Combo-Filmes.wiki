@@ -205,5 +205,5 @@ public class FIM : MonoBehaviour
 https://github.com/user-attachments/assets/95bc893b-8930-400f-a54a-383ff8d069fb
 
 # Atribuição dupla
-`Daniel Carvalho:`
-`Gabriel Barbosa:` 
+`Daniel Carvalho:` Pesquisou e Auxiliou na parte da programação e fez o cenário da cena. <br>
+`Gabriel Barbosa:` Fez a programação da fase e ajudando em cada parte dele.
