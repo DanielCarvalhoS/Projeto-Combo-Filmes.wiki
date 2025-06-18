@@ -172,7 +172,7 @@ public class FIM : MonoBehaviour
 
     void Update()
     {
-        if (transform.position.z > 120f)
+        if (transform.position.z > 210f)
         {
             menuContinuacao.gameObject.SetActive(true);
             Time.timeScale = 0f;
