@@ -144,4 +144,4 @@ https://assetstore.unity.com/packages/tools/input-management/mini-first-person-c
 
 - Para não haver confusão na leitura: A avaliação de um integrante será escrita pelo outro, ou seja, onde estiver o nome de um, o outro integrante que escreveu.<br>
 `Nicollas Lemes`: Nicollas ajudou com a codificação e me tirou muitas dúvidas durante o desenvolvimento da cena.<br>
-`Christian Varandas`:
+`Christian Varandas`: Christian trabalhou principalmente com a parte de jogabilidade e a com a construção gráfica de cena.
