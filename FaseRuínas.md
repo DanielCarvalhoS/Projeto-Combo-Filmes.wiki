@@ -76,11 +76,11 @@ São criadas variáveis para rigidbody e a força do pulo (velocidade com que o 
 
 No método Void Reset(), ele pega o componente do script GroundCheck (o qual confere se o jogador está ou não no chão, para impedir o pulo no ar). E logo abaixo, no método Awake(), ele pega o componente rigidbody e o liga à variável de mesmo nome.
 
-![image](https://github.com/user-attachments/assets/1d1048fa-65b8-4860-8fb1-b51f58e4bf45)
+![image](https://github.com/user-attachments/assets/ba7c67b1-fe99-4208-bd63-bed40d09ad16)
 
 No método LateUpdate(), ele então confere se o jogador apertou a tecla de pulo (barra de espaço no padrão do unity), e se se ele está ou não no chão. Se as condições forem atingidas, ele aplica uma força vertical para cima, permitindo o pulo com física, multiplicando por um valor para intensidade do pulo.  E por fim, ativa o evento jumped, criado no começo do script.
 
-![image](https://github.com/user-attachments/assets/e44b4296-7c75-4992-9c13-0a44f7d67885)
+![image](https://github.com/user-attachments/assets/f02629d6-42a5-4382-be54-64f43af51cc2)
 
 A força do pulo foi alterada no unity para 5
 
