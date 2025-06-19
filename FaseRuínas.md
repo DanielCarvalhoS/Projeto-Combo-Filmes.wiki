@@ -17,15 +17,15 @@ A cena consiste em dois corredores com armadilhas variadas, desde lanças que sa
 `Assets`
 | Nome | Foto |
 | --- | --- |
-| First Person Controller | (https://github.com/user-attachments/assets/98ee30ba-49fe-4e86-aded-fe82cd7e5b8d) |
-| Box_02 | ![image](https://github.com/user-attachments/assets/1760409a-df3f-4ddc-bdfd-369239d42e01) |
-| SpikeTrapD | ![image](https://github.com/user-attachments/assets/e4215057-dd91-4355-9d5b-b0515c341300) |
-| Blade01D | ![image](https://github.com/user-attachments/assets/4fedaf86-dd8d-419b-b0df-72d662eb6bd3) |
-| SwingTrapD | ![image](https://github.com/user-attachments/assets/17b2336d-57ad-4f56-9a86-ce141093ddba) |
-| Light_08 | ![image](https://github.com/user-attachments/assets/06206c2d-7388-4b06-a0b8-0975fa553b3b) |
-| Wall_27 | ![image](https://github.com/user-attachments/assets/495cbf39-e8b9-4c08-b66b-e7237afae75f) |
-| ChestTD | ![image](https://github.com/user-attachments/assets/e4b83d79-45f1-43ed-a94b-ffd695bd9c9c) |
-| ChestBD | ![image](https://github.com/user-attachments/assets/d6a40cf2-d0b1-413e-9ba9-1a49b4e15b44) |
+| First Person Controller | ![image](https://github.com/user-attachments/assets/d78cef4f-2114-4ede-bfed-fb8a0e6fef38) |
+| Box_02 | ![image](https://github.com/user-attachments/assets/5acadd81-e651-4c8e-b0bd-0bc6eb307f82) |
+| SpikeTrapD | ![image](https://github.com/user-attachments/assets/9acc8bf0-29e9-4567-950a-61e5031670c6) |
+| Blade01D | ![image](https://github.com/user-attachments/assets/10cc737a-741d-4c9f-b5a4-b15288de3fbd) |
+| SwingTrapD | ![image](https://github.com/user-attachments/assets/39adcd60-120c-43e4-a5e3-6b6c7988d190) |
+| Light_08 | ![image](https://github.com/user-attachments/assets/82f992c1-7855-48bc-8200-23634acd84ab) |
+| Wall_27 | ![image](https://github.com/user-attachments/assets/137b8c34-0b0a-4da7-a55d-3bce32f09cfc) |
+| ChestTD | ![image](https://github.com/user-attachments/assets/0f2156e5-739b-408d-b238-bbfaa8549840) |
+| ChestBD | ![image](https://github.com/user-attachments/assets/67f399e8-634a-4881-bad1-d38a54832541) |
 
 ## Imagens
 ![image](https://github.com/user-attachments/assets/2b7ef8e8-ebb6-4a06-980a-a2d260bfc3ea)
