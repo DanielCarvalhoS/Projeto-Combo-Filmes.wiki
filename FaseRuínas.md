@@ -89,13 +89,39 @@ No método LateUpdate(), ele então confere se o jogador apertou a tecla de pulo
 
 ## Crouch
 
+Este script é responsável pela função do personagem andar agachado.
+
+Ele inicia definindo a tecla Ctrl Esquerdo, como a que ativará a mecânica de agachar. Logo depois, alguns títulos para organizar os elementos públicos no Inspector do unity. Primeiramente, a variável movement, usando de referência o script FirstPersonMovement, e uma variável movementSpeed com valor 2. Essas duas respectivamente, irão dizer que a velocidade será diminuída ao agachar, e então atribui uma nova velocidade ao jogador (no caso, 2).
+
+Em seguida, ele pega o objeto que representa a cabeça/câmera do personagem, armazena sua altura original, e então dá uma nova posição para ela enquanto agachado. Novamente com títulos e mensagens organizando no Inspector do unity.
+
+Após a cabeça, ele referencia o collider do objeto, que será ajustado, e então armazena a colisão original. Por último, cria uma propriedade IsCrouched, que retornará true ou false, podendo ser alterada apenas por essa classe. E em seguida, dois eventos que serão chamados quando o jogador agachar e levantar (CrouchStart e CrouchEnd).
+
 ![image](https://github.com/user-attachments/assets/8a749236-a871-4a40-9346-b18d629878cb)
+
+Após declaradas as variáveis, no primeiro método Void Reset(), ele pega os componentes do script FirstPersonMovement, para o movimento. Do script Camera (o qual é responsável pela visão em primeira pessoa do jogador), para a altura da cabeça do personagem. E por último o collider do objeto, para a nova colisão.
 
 ![image](https://github.com/user-attachments/assets/eb8b0e04-2990-4f45-b9d8-68ab01f8a69e)
 
+No método LateUpdate(), ele confere se a tecla Ctrl Esquerdo está sendo apertada, confere se o código de abaixar a cabeça foi executado. Caso não tenha, ele salva uma vez a posição original onde ela estava. Caso tenha, ele então coloca a cabeça na nova posição, enquanto agachado.
+
+O código confere se há um collider, então garante que a sua altura original seja armazenada uma vez.
+
 ![image](https://github.com/user-attachments/assets/a74d1506-b91a-4908-8d7b-8d5dc16a8f8c)
 
+É criada uma variável loweringAmount, que dirá o quanto o personagem vai se abaixar. Em seguida, se a altura da cabeça foi salva, ele calcula a altura original, menos a altura agachado. Caso não tenha sido salva, ele apenas diminui a altura do colisor pela metade, garantindo o funcionamento.
+
+Logo abaixo, ajusta a altura do colisor, de forma que não seja negativa. E por último, ajeita o centro, para mantê-lo alinhado ao corpo.
+
+Se o jogador ainda não estiver agachado, efine então IsCrouched como true, reduz a velocidade, e ativa o evento CrouchStart.
+
 ![image](https://github.com/user-attachments/assets/b685ec5e-de65-43ec-97fa-24246efdac44)
+
+Por fim, esta parte do código cuidará da parte onde o jogador se levanta novamente.
+
+Se ele estiver agachado, ele retorna a cabeça/câmera para a posição original. Após a câmera, ele retorna o colisor para a posição original também, alinhando seu centro novamente.
+
+Ele então define IsCrouched como false, cancela o modificador da velocidade, fazendo-a voltar para seu estado original, e então ativa o evento de CroucnEnd, indicando o fim do estado de agachado do personagem.
 
 ![image](https://github.com/user-attachments/assets/0c594634-b41d-445d-9c36-15864b1f0098)
 
