@@ -72,6 +72,11 @@ Por último, ele utiliza GetAxis na horizontal e vertical, multiplicando pela ve
 
 ![image](https://github.com/user-attachments/assets/2be5271c-70ae-4a2f-baf8-618d19b1e161)
 
+A velocidade foi alterada no unity para 10, e a velocidade de corrida para o dobro.
+
+![image](https://github.com/user-attachments/assets/41d0cb44-59a5-42e9-880b-65e4fea8a2e2)
+
+
 ## Jump
 
 Este script possui a função de aplicar o pulo no personagem.
@@ -85,6 +90,11 @@ No método Void Reset(), ele pega o componente do script GroundCheck (o qual con
 No método LateUpdate(), ele então confere se o jogador apertou a tecla de pulo (barra de espaço no padrão do unity), e se se ele está ou não no chão. Se as condições forem atingidas, ele aplica uma força vertical para cima, permitindo o pulo com física, multiplicando por um valor para intensidade do pulo.  E por fim, ativa o evento jumped, criado no começo do script.
 
 ![image](https://github.com/user-attachments/assets/e44b4296-7c75-4992-9c13-0a44f7d67885)
+
+A força do pulo foi alterada no unity para 5
+
+![image](https://github.com/user-attachments/assets/189a1f2c-fbc6-483c-9fbb-2ed13c784a40)
+
 
 
 ## Crouch
@@ -124,6 +134,10 @@ Se ele estiver agachado, ele retorna a cabeça/câmera para a posição original
 Ele então define IsCrouched como false, cancela o modificador da velocidade, fazendo-a voltar para seu estado original, e então ativa o evento de CroucnEnd, indicando o fim do estado de agachado do personagem.
 
 ![image](https://github.com/user-attachments/assets/0c594634-b41d-445d-9c36-15864b1f0098)
+
+A velocidade de movimento enquanto agachado foi alterada para 5 no unity.
+
+![image](https://github.com/user-attachments/assets/5a762e9b-ab38-480a-8303-140157c6f66f)
 
 # Referências
 
