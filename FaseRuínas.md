@@ -7,7 +7,7 @@
 
 ## Descrição
 
-O mapa consiste em dois corredores com armadilhas váriadas, desde lanças que saem do chão, até machados presos ao teto, ou até mesmo que balançam de um lado para o outro. No meio do caminho, como se não bastassem as armadilhas, há também algumas caixas jogadas para atrapalhar a passagem. São inofensivas, porém, irritantes. No final, um buraco no chão o leva à um último corredor, onde no fim deste, está o tesouro perdido que o personagem tanto deseja encontrar.
+A cena consiste em dois corredores com armadilhas variadas, desde lanças que saem do chão, até machados presos ao teto, ou até mesmo que balançam de um lado para o outro. No meio do caminho, como se não bastassem as armadilhas, há também algumas caixas jogadas para atrapalhar a passagem. São inofensivas, porém, irritantes. No final, um buraco no chão o leva à um último corredor, onde no fim deste, está o tesouro perdido que o personagem tanto deseja encontrar.
 
 ## Assets utilizados
 
@@ -96,8 +96,14 @@ No método LateUpdate(), ele então confere se o jogador apertou a tecla de pulo
 
 ![image](https://github.com/user-attachments/assets/0c594634-b41d-445d-9c36-15864b1f0098)
 
-## Referências
+# Referências
 
 https://assetstore.unity.com/packages/3d/environments/dungeons/dungeon-low-poly-toon-battle-arena-tower-defense-pack-109791
 https://assetstore.unity.com/packages/3d/environments/dungeons/low-poly-dungeons-lite-177937
 https://assetstore.unity.com/packages/tools/input-management/mini-first-person-controller-174710
+
+# Avaliação da dupla
+
+- Para não haver confusão na leitura: A avaliação de um integrante será escrita pelo outro, ou seja, onde estiver o nome de um, o outro integrante que escreveu.<br>
+`Nicollas Lemes`:<br>
+`Christian Varandas`:
