@@ -17,7 +17,7 @@ A cena consiste em dois corredores com armadilhas variadas, desde lanças que sa
 `Assets`
 | Nome | Foto |
 | --- | --- |
-| First Person Controller | ![image](https://github.com/user-attachments/assets/98ee30ba-49fe-4e86-aded-fe82cd7e5b8d) |
+| First Person Controller | (https://github.com/user-attachments/assets/98ee30ba-49fe-4e86-aded-fe82cd7e5b8d) |
 | Box_02 | ![image](https://github.com/user-attachments/assets/1760409a-df3f-4ddc-bdfd-369239d42e01) |
 | SpikeTrapD | ![image](https://github.com/user-attachments/assets/e4215057-dd91-4355-9d5b-b0515c341300) |
 | Blade01D | ![image](https://github.com/user-attachments/assets/4fedaf86-dd8d-419b-b0df-72d662eb6bd3) |
