@@ -27,15 +27,6 @@ A cena consiste em dois corredores com armadilhas variadas, desde lanças que sa
 | ChestTD | ![image](https://github.com/user-attachments/assets/0f2156e5-739b-408d-b238-bbfaa8549840) |
 | ChestBD | ![image](https://github.com/user-attachments/assets/67f399e8-634a-4881-bad1-d38a54832541) |
 
-## Imagens
-![image](https://github.com/user-attachments/assets/2b7ef8e8-ebb6-4a06-980a-a2d260bfc3ea)
-
-![image](https://github.com/user-attachments/assets/daa533d7-e292-4435-8151-153f72786a40)
-
-![image](https://github.com/user-attachments/assets/3b7d2df3-ddbe-4d70-b68a-9ee34ffc9871)
-
-![image](https://github.com/user-attachments/assets/c66bd391-8043-424b-9e95-509cee713edb)
-
 # Scripts
 
 ## personagemColisao
