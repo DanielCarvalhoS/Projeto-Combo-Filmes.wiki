@@ -3,6 +3,9 @@
 >- Dupla: Christian Varandas e Nicollas Lemes
 >- Link da cena: [FaseRuínas](https://drive.google.com/drive/folders/1GxQgzUnqQJaYzf7Q5wHLlq-2SxpJOeVZ?usp=drive_link)
 
+> [!NOTE]
+ >- `OBS`: Ainda há alterações a serem feitas antes da data limite!!! (Quinta-feira - 19/06) Documentação do script Crouch e o Vídeo da cena.
+
 # Cena
 
 ## Descrição
