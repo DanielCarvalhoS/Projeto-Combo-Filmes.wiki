@@ -35,7 +35,7 @@ O código a seguir tem como principal função retirar as vidas do jogador (inic
 
 Inicialmente é criada uma classe Jogador, na qual através de um construtor de mesmo nome, daremos um valor a vida inicial do personagem (vidaInicio), essa sendo armazenada em "life". A variável do tipo Int "life" é publica para visualização, mas só pode ser alterada ao criar uma instância de Jogador, através do vidaInicio. Logo em seguida são criados os métodos "PerdeVida()" e "Derrotado()". O primeiro possui a função de retirar vidas do jogador, subtraindo-a em 1. Já o segundo possui a função de indicar que a vida do jogador é igual ou menor que 0, utilizando "return", que irá retornar o valor como false ou true.
 
-![image](https://github.com/user-attachments/assets/be430706-71d8-407f-a350-c07767773de6)
+![image](https://github.com/user-attachments/assets/b97f7a4b-a8cb-46a7-9ade-863baae254a7)
 
 Após criada a classe com seus atributos e métodos, o código segue para a parte da colisão. Inicialmente é criada uma variável jogador para a classe Jogador, logo em seguida sendo chamada para a instância da classe de mesmo nome, no método "Start()". Ao instanciar a classe, é indicado entre os parênteses o valor 3 para "vidaInicio"
 
