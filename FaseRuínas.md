@@ -141,7 +141,7 @@ A velocidade de movimento enquanto agachado foi alterada para 5 no unity.
 
 # Vídeo
 
-Uploading video mostra cultural fase 3.mp4…
+https://github.com/user-attachments/assets/d647bddd-01d5-4bfb-ba87-fb44b4b4d54c
 
 # Referências
 
