@@ -4,7 +4,7 @@
 >- Link da cena: [FaseRuínas](https://drive.google.com/drive/folders/1GxQgzUnqQJaYzf7Q5wHLlq-2SxpJOeVZ?usp=drive_link)
 
 > [!NOTE]
- >- `OBS`: Ainda há alterações a serem feitas antes da data limite!!! (Quinta-feira - 19/06) Documentação do script Crouch e o Vídeo da cena.
+ >- `Vídeo`: Houve uma tentativa falha de gravar o vídeo da cena pelo OBS, porém, ficou muito travado. Optamos por gravar pela tela do celular, que apesar de não possuir a mesma qualidade, daria uma noção melhor da cena rodando.
 
 # Cena
 
@@ -138,6 +138,10 @@ Ele então define IsCrouched como false, cancela o modificador da velocidade, fa
 A velocidade de movimento enquanto agachado foi alterada para 5 no unity.
 
 ![image](https://github.com/user-attachments/assets/5a762e9b-ab38-480a-8303-140157c6f66f)
+
+## Vídeo
+
+
 
 # Referências
 
