@@ -41,7 +41,7 @@ Após criada a classe com seus atributos e métodos, o código segue para a part
 
 Em seguida, vamos ao método "OnCollisionEnter", que dirá o que vai acontecer com o jogador ao entrar em colisão. Primeiramente, é imposta uma situação onde ao entrar em contato com um objeto, ele irá buscar sua Tag. Caso a Tag seja "obstaculo" (como o nome já diz, é referente aos obstáculos no cenário), ele puxará o método "PerdeVida()" usando a variável jogador, logo depois mostrando a quantidade de vidas restantes no console. Se o método "Derrotado()" for verdadeiro, o jogo irá carregar a cena novamente, reiniciando a fase. E por fim, caso a Tag seja "tesouro" (referente ao baú, o objetivo da fase), será enviada uma mensagem ao consola, dizendo "Objetivo conluído!".
 
-![image](https://github.com/user-attachments/assets/a4780fb9-d0b3-46fc-afea-ec56443acb46)
+![image](https://github.com/user-attachments/assets/d8e17f73-8b8e-41ee-80a7-4708f29b3745)
 
 # Scripts da asset store
 
@@ -53,7 +53,7 @@ Este script é responsavel pela movimentação do jogador enquanto no chão, and
 
 Inicialmente são criadas variáveis públicas (As quais podemos modificar os valores pelo unity depois). A variável speed indicará sua velocidade, com um valor inicial igual a 5. Logo abaixo um Header coloca um título de "Running", para separar no unity as variáveis do movimento comum, do movimento enquanto correndo. canRun retornará true ou false, indicando se o jogador poderá correr ou não. IsRunning será utilizada mais a frente, para indicar que o jogador está correndo, também retorna true ou false. RunSpeed indica a velocidade enquanto correndo, num valor float, inicialmente definido como 9 (obviamente será maior que o valor da caminhada normal). runningKey indicará a tecla Shift Esquerdo como a que ativará a corrida. E por fim, uma variável rigidbody. Em seguida, ele cria uma lista de funções que retorna float, chamada speedOverrides, será utilizada mais a frente. No método Awake, ele pega o componente do rigidbody do objeto, antes de qualquer coisa.
 
-![image](https://github.com/user-attachments/assets/43816cb4-dd94-4dbc-81e5-a44d7a00a3f7)
+![image](https://github.com/user-attachments/assets/0ae743a4-9c56-4507-91b4-22383ff2fcca)
 
 Num método FixedUpdate() ele indica que a variável IsRunning será verdadeira se o jogador possuir permissão para correr, e se a tecla Shift Esquerdo for ativada. Logo abaixo cria uma variável chamada targetMovingSpeed, indicando que se IsRunning retornar verdadeiro, a variável utilizará runSpeed. Caso contrário, utilizará speed.
 
@@ -61,7 +61,7 @@ Em seguida, uma condição dizendo que, se speedOverrides possuir alguma funçã
 
 Por último, ele utiliza GetAxis na horizontal e vertical, multiplicando pela velocidade (targetMovingSpeed). Isso se refere as teclas de movimento AWSD, ou as setas do teclado. A última linha permite que o personagem se mova fisicamente pelo cenário, indo na direção que o jogador estiver olhando.
 
-![image](https://github.com/user-attachments/assets/2be5271c-70ae-4a2f-baf8-618d19b1e161)
+![image](https://github.com/user-attachments/assets/f0e2fa44-0a0c-4aae-9711-62ed48290c31)
 
 A velocidade foi alterada no unity para 10, e a velocidade de corrida para o dobro.
 
