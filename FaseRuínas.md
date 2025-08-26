@@ -41,7 +41,7 @@ Após criada a classe com seus atributos e métodos, o código segue para a part
 
 Em seguida, vamos ao método "OnCollisionEnter", que dirá o que vai acontecer com o jogador ao entrar em colisão. Primeiramente, é imposta uma situação onde ao entrar em contato com um objeto, ele irá buscar sua Tag. Caso a Tag seja "obstaculo" (como o nome já diz, é referente aos obstáculos no cenário), ele puxará o método "PerdeVida()" usando a variável jogador, logo depois mostrando a quantidade de vidas restantes no console. Se o método "Derrotado()" for verdadeiro, o jogo irá carregar a cena novamente, reiniciando a fase. E por fim, caso a Tag seja "tesouro" (referente ao baú, o objetivo da fase), o jogo irá carregar a cena da próxima fase.
 
-![image](https://github.com/user-attachments/assets/d8e17f73-8b8e-41ee-80a7-4708f29b3745)
+<img width="503" height="476" alt="image" src="https://github.com/user-attachments/assets/a62d0ccd-5174-4f45-af74-095d5cb5700b" />
 
 # Scripts da asset store
 
