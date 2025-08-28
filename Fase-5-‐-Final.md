@@ -31,6 +31,10 @@ A cena consiste em um deserto, com casas de um vilarejo destruídas. O jogador d
 | Rock_2 | <img width="335" height="242" alt="image" src="https://github.com/user-attachments/assets/511a2248-4a89-4ca6-a8b4-6353fae4a17c" /> |
 | Rock_4 | <img width="336" height="193" alt="image" src="https://github.com/user-attachments/assets/d69b82f2-2564-4f20-a89f-4a1b4609242f" /> |
 | Rock_6 | <img width="319" height="317" alt="image" src="https://github.com/user-attachments/assets/23283ee2-62a0-422d-bd4b-0b123615d5c6" /> |
+| Mounting_3 | <img width="733" height="277" alt="image" src="https://github.com/user-attachments/assets/18754026-24e7-40da-b5e1-98d470d46c6e" /> |
+| Mounting_2 | <img width="517" height="277" alt="image" src="https://github.com/user-attachments/assets/639e771b-e52a-4052-b498-a99bcf252a3a" /> |
+| Mounting_1 | <img width="537" height="273" alt="image" src="https://github.com/user-attachments/assets/bbfc1c5e-d2e5-4471-8f84-e533969c6774" /> |
+| Log_1 | <img width="209" height="346" alt="image" src="https://github.com/user-attachments/assets/78d0ceff-bba5-4c53-99a1-876a9ba25b8a" /> |
 
 # Scripts
 
