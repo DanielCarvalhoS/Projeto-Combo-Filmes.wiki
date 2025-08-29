@@ -7,7 +7,7 @@
 
 ## Descrição
 
-A cena consiste em um deserto, com casas de um vilarejo destruídas. O jogador deve recrutar os personagens ao redor para uma rebelião, o objetivo da fase é interagir com o total de NPCs no mapa.
+A fase final do jogo, consiste em um deserto, com casas de um vilarejo destruídas. O jogador deve caminhar pelo mapa, procurar pelos personagens, e então recrutá-los para uma rebelião. O objetivo da fase é interagir com o total de NPCs no mapa, ao recrutar os 5 personagens, o jogo é concluído.
 
 ## Assets utilizados
 
