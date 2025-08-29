@@ -1,3 +1,8 @@
+>[!Important]
+ > `Projeto:`
+>- Dupla: Christian Varandas e Daniel Carvalho
+>- Link da cena:
+
 # Cena
 
 ## Descrição
@@ -121,3 +126,7 @@ A velocidade de movimento enquanto agachado foi alterada para 5 no unity.
 https://assetstore.unity.com/packages/tools/input-management/mini-first-person-controller-174710
 https://assetstore.unity.com/packages/3d/environments/dungeons/low-poly-dungeons-lite-177937
 https://assetstore.unity.com/packages/3d/environments/dungeons/dungeon-low-poly-toon-battle-arena-tower-defense-pack-109791
+
+# Avaliação da dupla
+
+- Para não haver confusão na leitura: A avaliação de um integrante será escrita pelo outro, ou seja, onde estiver o nome de um, o outro integrante que escreveu.<br>
