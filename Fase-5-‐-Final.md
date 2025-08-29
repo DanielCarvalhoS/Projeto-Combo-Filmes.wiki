@@ -1,6 +1,6 @@
 >[!Important]
  > `Projeto:`
->- Dupla: Christian Varandas e Daniel Carvalho
+>- Grupo: Christian Varandas, Daniel Carvalho, Gabriel Barbosa e Nicollas Lemes
 >- Link da cena: 
 
 # Cena
