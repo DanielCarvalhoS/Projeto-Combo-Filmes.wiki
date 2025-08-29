@@ -51,4 +51,3 @@ https://assetstore.unity.com/packages/tools/input-management/mini-first-person-c
 
 # Avaliação do grupo
 
-- Para não haver confusão na leitura: A avaliação de um integrante será escrita pelo outro, ou seja, onde estiver o nome de um, o outro integrante que escreveu.<br>
