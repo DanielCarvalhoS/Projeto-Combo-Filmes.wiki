@@ -20,7 +20,7 @@ Esse script funciona da mesma forma que na terceira fase, porém, com algumas ad
 
 Na parte da colisão, foram adicionadas mais duas tags para retornarem algo após uma colisão. Sendo elas: saidaF, para a saída falsa. E saidaV, para a verdadeira.
 
-Ao colidir com a tag saidaF, o código irá recarregar a cena, e o jogador terá que fazer o caminho todo novamente. Já ao colidir com a tag saidaV, uma mensagem aparecerá no console, indicando que o jogador encontrou a saída.
+Ao colidir com a tag saidaF, o código irá recarregar a cena, e o jogador terá que fazer o caminho todo novamente. Já ao colidir com a tag saidaV, o jogo carregará a próxima e última fase.
 
 <img width="319" height="142" alt="image" src="https://github.com/user-attachments/assets/d9e810e5-47dc-4b32-aee3-b6ba4571d86c" />
 
