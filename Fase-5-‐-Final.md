@@ -49,6 +49,6 @@ https://assetstore.unity.com/packages/3d/environments/dungeons/dungeon-low-poly-
 https://assetstore.unity.com/packages/3d/environments/dungeons/low-poly-dungeons-lite-177937
 https://assetstore.unity.com/packages/tools/input-management/mini-first-person-controller-174710
 
-# Avaliação da dupla
+# Avaliação do grupo
 
 - Para não haver confusão na leitura: A avaliação de um integrante será escrita pelo outro, ou seja, onde estiver o nome de um, o outro integrante que escreveu.<br>
