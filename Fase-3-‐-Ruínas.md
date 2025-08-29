@@ -31,7 +31,7 @@ A cena consiste em dois corredores com armadilhas variadas, desde lanças que sa
 
 ## personagemColisao
 
-O código a seguir tem como principal função retirar as vidas do jogador (inicialmente são 3), ao entrar em contato com um obstáculo. Caso no final da fase, o jogador entre em contato com o baú, uma mensagem escrito "Objetivo concluído!" é enviada no console.
+O código a seguir tem como principal função retirar as vidas do jogador (inicialmente são 3), ao entrar em contato com um obstáculo. Caso no final da fase, o jogador entre em contato com o baú, ele carregará a próxima cena.
 
 Inicialmente é criada uma classe Jogador, na qual através de um construtor de mesmo nome, daremos um valor a vida inicial do personagem (vidaInicio), essa sendo armazenada em "life". A variável do tipo Int "life" é publica para visualização, mas só pode ser alterada ao criar uma instância de Jogador, através do vidaInicio. Logo em seguida são criados os métodos "PerdeVida()" e "Derrotado()". O primeiro possui a função de retirar vidas do jogador, subtraindo-a em 1. Já o segundo possui a função de indicar que a vida do jogador é igual ou menor que 0, utilizando "return", que irá retornar o valor como false ou true.
 
