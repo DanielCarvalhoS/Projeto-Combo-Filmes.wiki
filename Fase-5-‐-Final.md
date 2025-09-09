@@ -14,7 +14,7 @@ A fase final do jogo, consiste em um deserto, com casas de um vilarejo destruíd
 `Assets`
 | Nome | Foto |
 | --- | --- |
-| First Person Controller | ![image](https://github.com/user-attachments/assets/d78cef4f-2114-4ede-bfed-fb8a0e6fef38) |
+| First Person Controller | <img width="259" height="288" alt="image" src="https://github.com/user-attachments/assets/8807f7a7-d019-4658-b517-7f32ec0afbe0" /> |
 | house_aband | <img width="473" height="334" alt="image" src="https://github.com/user-attachments/assets/1870b084-6712-4f88-912f-ad170225f116" /> |
 | house_roof | <img width="363" height="195" alt="image" src="https://github.com/user-attachments/assets/d29af782-a1eb-46af-8c55-c33972e83183" /> |
 | house_ruined | <img width="520" height="344" alt="image" src="https://github.com/user-attachments/assets/418147c3-e648-45e0-b5cb-a3f5a261df54" /> |
