@@ -1,7 +1,6 @@
 >[!Important]
  > `Projeto:`
 >- Dupla: Christian Varandas e Daniel Carvalho
->- Link da cena:
 
 # Cena
 
@@ -18,17 +17,6 @@ A cena é a continuação direta da cena 3. Ao pegar o tesouro, o jogador precis
 | Wall_27 | ![image](https://github.com/user-attachments/assets/137b8c34-0b0a-4da7-a55d-3bce32f09cfc) |
 
 # Scripts
-
-## personagemColisao
-
-Esse script funciona da mesma forma que na terceira fase, porém, com algumas adições simples para a fase atual.
-
-Na parte da colisão, foram adicionadas mais duas tags para retornarem algo após uma colisão. Sendo elas: saidaF, para a saída falsa. E saidaV, para a verdadeira.
-
-Ao colidir com a tag saidaF, o código irá recarregar a cena, e o jogador terá que fazer o caminho todo novamente. Já ao colidir com a tag saidaV, o jogo carregará a próxima e última fase.
-
-<img width="319" height="142" alt="image" src="https://github.com/user-attachments/assets/d9e810e5-47dc-4b32-aee3-b6ba4571d86c" />
-
 
 # Scripts da asset store
 
