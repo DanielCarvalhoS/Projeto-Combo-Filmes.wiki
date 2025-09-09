@@ -12,6 +12,8 @@
 
 A cena consiste em dois corredores com armadilhas variadas, desde lanças que saem do chão, até machados presos ao teto, ou até mesmo que balançam de um lado para o outro. No meio do caminho, como se não bastassem as armadilhas, há também algumas caixas jogadas para atrapalhar a passagem. São inofensivas, porém, irritantes. No final, um buraco no chão o leva à um último corredor, onde no fim deste, está o tesouro perdido que o personagem tanto deseja encontrar.
 
+Para o desenvolvimento da fase, foram utilizados assets da Assets Store e elementos do Unity. As armadilhas e obstáculos possuem colisões para afetar o jogador. O baú no final também, porém, para avançar para a fase seguinte.
+
 ## Assets utilizados
 
 `Assets`
@@ -29,9 +31,17 @@ A cena consiste em dois corredores com armadilhas variadas, desde lanças que sa
 
 # Scripts
 
-## personagemColisao
+## PersonagemColisao
 
+A função do script para essa fase consiste em, diminuir a vida do jogador sempre que colidir com um obstáculo. O número máximo de vidas do jogador é 4.
 
+## BarraVida
+
+É utilizado durante a fase para diminuir o valor do Slider (barra de vida) junto da vida do jogador.
+
+## MenuBotao
+
+Possui sua função na tela de derrota, nos dois botões do painel, de reiniciar e voltar ao menu.
 
 # Scripts da asset store
 
@@ -39,7 +49,7 @@ Os scripts a seguir foram pegos da Asset Store, para o movimento do jogador, vin
 
 ## FirstPersonMovement
 
-
+Script responsável pela movimentação do personagem.
 
 A velocidade foi alterada no unity para 10, e a velocidade de corrida para o dobro.
 
@@ -48,7 +58,7 @@ A velocidade foi alterada no unity para 10, e a velocidade de corrida para o dob
 
 ## Jump
 
-
+Script responsável pelo pulo.
 
 A força do pulo foi alterada no unity para 5
 
@@ -56,7 +66,7 @@ A força do pulo foi alterada no unity para 5
 
 ## Crouch
 
-
+Script responsável pelo personagem poder agachar enquanto se movimenta.
 
 A velocidade de movimento enquanto agachado foi alterada para 5 no unity.
 
