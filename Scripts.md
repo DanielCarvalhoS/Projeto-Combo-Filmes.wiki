@@ -26,6 +26,34 @@ Finalizando o Script, o método mostrarTela inverte o que foi definido no métod
 
 <img width="232" height="77" alt="image" src="https://github.com/user-attachments/assets/8d380ef3-b964-456b-8ba1-75434a6f3f37" />
 
+## barraVida
+
+Esse é o Script que faz com que o Slider diminua junto da vida do jogador. É utilizado junto do personagemColisao nas fases 3, 4 e 5.
+
+No início, é criada uma variável para o Slider, com o mesmo nome. Um constructor atribui uma variável "s" para o Slider. Em seguida, o método mudarHp define que o valor do slider é igual a life. O método vidaMaxima define que o valor do slider é igual a life, e seu valor máximo também.
+
+<img width="299" height="349" alt="image" src="https://github.com/user-attachments/assets/c63de960-f5ab-4fe8-b931-22a6afe0d9c4" />
+
+Após a criação da classe, é criada uma variável para ela, nomeada "barra". No método Awake, criamos uma instância dessa classe. Por último, são criados dois métodos de mesmo nome que os anteriores, com a função de chamá-los através da variável barra, utilizando life como parâmetro.
+
+<img width="339" height="243" alt="image" src="https://github.com/user-attachments/assets/a4444b2b-aeed-4049-8cd1-4cc7f6431322" />
+
+## menuBotao
+
+Script utilizado para os botões das UI em geral, é utilizado nas cenas 3, 4 e 5.
+
+Inicialmente, temos os botões do menu principal, sendo o de jogar e o de sair. O de jogar possui a função de carregar a primeira cena, e o de sair, fecha a aplicação.
+
+<img width="284" height="176" alt="image" src="https://github.com/user-attachments/assets/1ff5463f-aea3-4708-8283-3d47e6c9e9dc" />
+
+O botão de reiniciar funciona para qualquer cena que o método for chamado. Ele recarrega a cena aberta, e então habilita novamente todos os scripts desabilitados pela tela de derrota. Retomando também o time.scale para 1, fazendo com que o tempo volte ao normal.
+
+<img width="407" height="209" alt="image" src="https://github.com/user-attachments/assets/461a26b3-8048-4206-8194-ceb5d28a582c" />
+
+O botão de voltar ao menu possui exatamente a mesma função do de reiniciar, com a única diferença de que ele carrega a cena do menu.
+
+<img width="418" height="186" alt="image" src="https://github.com/user-attachments/assets/ce303a91-c838-4000-b404-99547d24147c" />
+
 # Scripts da asset store
 
 Os scripts a seguir foram pegos da Asset Store, para o movimento do jogador, vindo com algumas funções de pulo, correr e agachar. Consiste em um controle do jogador em primeira pessoa. Esses scripts já prontos serão algo temporário, utilizados aqui agora pois o foco da cena não é o movimento em si, mas sim a mecânica dos obstáculos. Ao longo do projeto até a data da Mostra, possivelmente serão alterados ou até mesmo descartados, substituídos por scripts nossos. Por isso, estarão documentados aqui os três ligados ao GameObject do jogador.
