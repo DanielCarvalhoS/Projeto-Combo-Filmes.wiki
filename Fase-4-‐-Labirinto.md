@@ -7,6 +7,9 @@
 ## Descrição
 
 A cena é a continuação direta da cena 3. Ao pegar o tesouro, o jogador precisa sair do local, uma parede se abre ao fim do corredor. Para escapar, ele precisa passar pelo labirinto, onde existem duas saídas, uma verdadeira e outra falsa. Caso o jogador passe pela saída falsa, é fim de jogo. E obviamente, se passar pela verdadeira, passa para a próxima e última fase.
+
+A fase foi desenvolvida com assets da Assets Store, a maioria deles reutilizados da fase 3, tendo em mente que ambas as fazes se passam no mesmo local na narrativa. Colisões foram utilizadas para as saídas falsa e verdadeira.
+
 ## Assets utilizados
 
 `Assets`
@@ -18,21 +21,33 @@ A cena é a continuação direta da cena 3. Ao pegar o tesouro, o jogador precis
 
 # Scripts
 
+## PersonagemColisao
+
+A função do script para essa fase consiste em, diminuir a vida do jogador sempre que colidir com um obstáculo. O número máximo de vidas do jogador é 4.
+
+## BarraVida
+
+É utilizado durante a fase para diminuir o valor do Slider (barra de vida) junto da vida do jogador.
+
+## MenuBotao
+
+Possui sua função na tela de derrota, nos dois botões do painel, de reiniciar e voltar ao menu.
+
 # Scripts da asset store
 
 Os scripts a seguir foram pegos da Asset Store, para o movimento do jogador, vindo com algumas funções de pulo, correr e agachar. Consiste em um controle do jogador em primeira pessoa. Esses scripts já prontos serão algo temporário, utilizados aqui agora pois o foco da cena não é o movimento em si, mas sim a mecânica dos obstáculos. Ao longo do projeto até a data da Mostra, possivelmente serão alterados ou até mesmo descartados, substituídos por scripts nossos. Por isso, estarão documentados aqui os três ligados ao GameObject do jogador.
 
 ## FirstPersonMovement
 
-
+Script responsável pela movimentação do personagem.
 
 A velocidade foi alterada no unity para 10, e a velocidade de corrida para o dobro.
 
-![image](https://github.com/user-attachments/assets/41d0cb44-59a5-42e9-880b-65e4fea8a2e2)
+<img width="318" height="158" alt="image" src="https://github.com/user-attachments/assets/a2dcfe7d-15ee-4098-9cc1-5d7599ed0154" />
 
 ## Jump
 
-
+Script responsável pelo pulo.
 
 A força do pulo foi alterada no unity para 5
 
@@ -40,7 +55,7 @@ A força do pulo foi alterada no unity para 5
 
 ## Crouch
 
-
+Script responsável pelo personagem poder agachar enquanto se movimenta.
 
 A velocidade de movimento enquanto agachado foi alterada para 5 no unity.
 
