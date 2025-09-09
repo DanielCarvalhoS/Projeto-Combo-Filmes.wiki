@@ -45,9 +45,12 @@ A fase final do jogo, consiste em um deserto, com casas de um vilarejo destruíd
 
 # Referências
 
-https://assetstore.unity.com/packages/3d/environments/dungeons/dungeon-low-poly-toon-battle-arena-tower-defense-pack-109791
-https://assetstore.unity.com/packages/3d/environments/dungeons/low-poly-dungeons-lite-177937
 https://assetstore.unity.com/packages/tools/input-management/mini-first-person-controller-174710
+https://assetstore.unity.com/packages/3d/environments/abandoned-buildings-62875
+https://assetstore.unity.com/packages/3d/environments/landscapes/polydesert-107196
+https://assetstore.unity.com/packages/3d/environments/historic/low-poly-wild-west-village-312360
+https://assetstore.unity.com/packages/3d/environments/landscapes/lowpoly-environment-pack-99479
+https://assetstore.unity.com/packages/vfx/shaders/free-skybox-extended-shader-107400
 
 # Avaliação do grupo
 
