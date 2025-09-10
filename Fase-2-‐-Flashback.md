@@ -1,6 +1,7 @@
 >[!Important]
  > `Projeto:`
 >- Dupla: Gabriel Barbosa e Nicollas Lemes
+>- Video da cena: https://youtu.be/yXjyrB_uNGw
 
 # Cena
 
@@ -12,21 +13,18 @@ Para o desenvolvimento da fase, foram utilizados principalmente assets da Assets
 ## Assets utilizados
 
 Na parte dos obstáculos foi utilizado pedras, caixas, barris, cercas e carrinhos de madeira <br>
-
-<img width="832" height="237" alt="image" src="https://github.com/user-attachments/assets/4ffa7c18-e0ad-43ed-b337-8a1177428300" />
-<br>
-
 Na parte do cenário, foi utilizado montanhas, casas abandonadas, itens de lugares destruídos ou abandonados no geral.<br>
-<img width="505" height="235" alt="Captura de tela 2025-09-09 220421" src="https://github.com/user-attachments/assets/46bb0b32-0613-4f1c-bd5c-b56fedd0bc7f" />
-<img width="475" height="157" alt="Captura de tela 2025-09-09 220456" src="https://github.com/user-attachments/assets/3b8dfa97-e738-4b78-b4e5-c6c3bc6a817d" />
-<img width="370" height="404" alt="Captura de tela 2025-09-09 220510" src="https://github.com/user-attachments/assets/6a94fc80-cd96-49f6-b79a-6b36768864ed" />
-<img width="411" height="328" alt="Captura de tela 2025-09-09 220614" src="https://github.com/user-attachments/assets/a58768fe-e4ba-46d4-93e5-874e352f5a53" />
-<br>
-
 Como mestre foi usado um asset da Kureha de One Piece, já como o player foi usado o First Person Controller.<br>
-<img width="268" height="466" alt="Captura de tela 2025-09-09 220544" src="https://github.com/user-attachments/assets/f540f52a-78ea-4450-93c1-63ea44f4971a" />
-<img width="213" height="264" alt="Captura de tela 2025-09-09 220558" src="https://github.com/user-attachments/assets/5c469c36-2901-43fa-a7dd-d0652549fded" />
 
+| Objeto | Imagem |
+| --- | --- |
+| Obstáculos | <img width="832" height="237" alt="obstaculos" src="https://github.com/user-attachments/assets/de187ce0-1b8d-4b44-9c48-10462ca0b634" />
+| Casa | <img width="505" height="235" alt="Captura de tela 2025-09-09 220421" src="https://github.com/user-attachments/assets/64f6d262-6c6b-47e8-a50a-a763874a3faf" />
+| Casinhas | <img width="370" height="404" alt="Captura de tela 2025-09-09 220510" src="https://github.com/user-attachments/assets/e733be06-a33a-4b4d-9f5e-c92e638e4fca" />
+| Outros itens | <img width="475" height="157" alt="Captura de tela 2025-09-09 220456" src="https://github.com/user-attachments/assets/143ce437-4ec8-4313-a504-0ecf98eb7a5f" />
+| Montanha | <img width="411" height="328" alt="Captura de tela 2025-09-09 220614" src="https://github.com/user-attachments/assets/36a13746-3b79-41ff-a5ee-7eb1c0a85cfa" />
+| Mestre | <img width="268" height="466" alt="Captura de tela 2025-09-09 220544" src="https://github.com/user-attachments/assets/d2332b35-eb79-4aa1-bde5-c3886ad282eb" />
+| First Person Controller | <img width="213" height="264" alt="Captura de tela 2025-09-09 220558" src="https://github.com/user-attachments/assets/05228cc1-2e39-4f1f-ad0d-e0dbf12989ec" />
 
 
 # Scripts
