@@ -32,7 +32,7 @@ A fase foi desenvolvida com assets da `Assets Store`, a maioria deles reutilizad
 
 A função do script para essa fase consiste em, diminuir a vida do jogador sempre que colidir com um obstáculo. O número máximo de vidas do jogador é 4.
 
-## BarraVida
+## [BarraVida](https://github.com/DanielCarvalhoS/Projeto-Combo-Filmes/wiki/Scripts#barravida)
 
 É utilizado durante a fase para diminuir o valor do Slider (barra de vida) junto da vida do jogador.
 
