@@ -621,6 +621,15 @@ public class StatusInimigo
 
 ```
 
+- Para a classe StatusInimigos, colocamos os atributos de `Velocidade`, `AlcanceDeteccao`, `AlcanceColisao` e por fim o atributo agent que irá utilizar da função NavMesh. Feito organizamos uma instância para que seja possível chamar os atributos em nossos métodos.
+
+
+- A primeiro modo, vamos criar um método `Perseguir`, e este será um dos nosso principais métodos para a funcionalidade de nossa classe. Vamos colocar os  pegar os valores de distância do inimigo e do player e fazer uma função que instâncie a distância em Vector3 que funciona para dizer o quanto o inimigo está longe do player. E caso esteja no alcance de detecção o inimigo vai olhar em direção do player.
+
+- O RayCast lança um raio invisível para verificar se há visão direta sem obstáculos. Assim o `inimigo.position + vector3.up *1.0` faz com que o raio seja lançado da altura dos olhos do inimigo, está sendo normalizada para que o raio se mantenha reto e o hit guardando o objeto atingido pelo raio (Out é uma palavra chave do C# que retorna um valor extra por uma variável de saída, então caso o raio acerte, as informações serão escritas dentro da variável hit. E caso o RayCast acerte o player, o inimigo persegue utilizando o `agent.SetDestination`.
+
+- Por fim o método `VerificarColisao` que resumidamente mede a posição entre inimigo e player e se caso ocorra colisão, ele retorna uma mensagem no console.
+
 ---
 
 ## InimigoBase
@@ -661,6 +670,12 @@ public class InimigoBase : MonoBehaviour
 
 ```
 
+- Primeiro pegamos a classe `StatusInimigos` e transformamos ela no objeto enemy, referenciamos ambos `NavMeshAgent` (para movimentação NavMash) e o player para o Inimigo saber onde está o jogador. 
+
+- Pega o `NavMeshAgent` que já está no inimigo (GetComponent) e após criamos o objeto enemy passando os atributos da classe `StatusInimigos`. Caso o player não for arrastado para o inspetor ele vai tentar achar ele pela tag "Player"
+
+- E por fim temos a execução de todo o frame, na qual o player não existe, sai do método `return` mas caso exista ele faz o inimigo perseguir o jogador (com RayCast e NavMesh) e também checa se houve colisão.
+
 ---
 
 ## ChaoFalso
@@ -700,6 +715,10 @@ public class ChaoFalso : MonoBehaviour
 
 ```
 
+- Colocamos um `delay` público para seja possível editar no inspetor caso necessário, junto de um `Rigidbody` e um Joint. Começamos identificando o Rigidbody e o joint pelo `GetComponent`. Colocamos uma função que caso haja colisão, o script vai analisar se foi o objeto com a tag "Player", assim efetuando uma "agenda de execução" (Ordem dos fatores) depois do delay, usando Invoke.
+
+- Por fim, se o chão tiver joint ele vai liberar, além de desativar o `Kinematics`, fazendo com que o objeto libere também a sua física, possibilitando que ele despenque. (O Rigidybody está marcado como Kinematic).
+
 ---
 
 
@@ -729,6 +748,6 @@ public class FinalVideo : MonoBehaviour
 }
 
 ```
-
+Uma String com valor default de menu logo de início, na qual começamos o script dizendo que quando o ponto de loop seja chego (final do video) ele vai rodar a função `OnVideoEnd` que vai puxar a cena que está dentro da cenaMenu.
 ---
 
