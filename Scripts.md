@@ -269,70 +269,296 @@ Os scripts a seguir foram pegos da `Asset Store`, para o movimento do jogador, v
 ## FirstPersonMovement
 
 ```csharp
+using System.Collections.Generic;
+using UnityEngine;
+
+public class FirstPersonMovement : MonoBehaviour
+{
+    public float speed = 5;
+
+    [Header("Running")]
+    public bool canRun = true;
+    public bool IsRunning { get; private set; }
+    public float runSpeed = 9;
+    public KeyCode runningKey = KeyCode.LeftShift;
+
+    Rigidbody rigidbody;
+    /// <summary> Functions to override movement speed. Will use the last added override. </summary>
+    public List<System.Func<float>> speedOverrides = new List<System.Func<float>>();
+
+
+
+    void Awake()
+    {
+        // Get the rigidbody on this.
+        rigidbody = GetComponent<Rigidbody>();
+    }
+
+    void FixedUpdate()
+    {
+        // Update IsRunning from input.
+        IsRunning = canRun && Input.GetKey(runningKey);
+
+        // Get targetMovingSpeed.
+        float targetMovingSpeed = IsRunning ? runSpeed : speed;
+        if (speedOverrides.Count > 0)
+        {
+            targetMovingSpeed = speedOverrides[speedOverrides.Count - 1]();
+        }
+
+        // Get targetVelocity from input.
+        Vector2 targetVelocity =new Vector2( Input.GetAxis("Horizontal") * targetMovingSpeed, Input.GetAxis("Vertical") * targetMovingSpeed);
+
+        // Apply movement.
+        rigidbody.linearVelocity = transform.rotation * new Vector3(targetVelocity.x, rigidbody.linearVelocity.y, targetVelocity.y);
+    }
+}
+```
 
 Este script é responsavel pela movimentação do jogador enquanto no chão, andando e correndo.
 
-Inicialmente são criadas variáveis públicas (As quais podemos modificar os valores pelo unity depois). A variável speed indicará sua velocidade, com um valor inicial igual a 5. Logo abaixo um Header coloca um título de "Running", para separar no unity as variáveis do movimento comum, do movimento enquanto correndo. canRun retornará true ou false, indicando se o jogador poderá correr ou não. IsRunning será utilizada mais a frente, para indicar que o jogador está correndo, também retorna true ou false. RunSpeed indica a velocidade enquanto correndo, num valor float, inicialmente definido como 9 (obviamente será maior que o valor da caminhada normal). runningKey indicará a tecla Shift Esquerdo como a que ativará a corrida. E por fim, uma variável rigidbody. Em seguida, ele cria uma lista de funções que retorna float, chamada speedOverrides, será utilizada mais a frente. No método Awake, ele pega o componente do rigidbody do objeto, antes de qualquer coisa.
+Inicialmente são criadas variáveis públicas (As quais podemos modificar os valores pelo unity depois). A variável speed indicará sua velocidade, com um valor inicial igual a 5. Logo abaixo um Header coloca um título de `"Running"`, para separar no unity as variáveis do movimento comum, do movimento enquanto correndo. canRun retornará true ou false, indicando se o jogador poderá correr ou não. `IsRunning` será utilizada mais a frente, para indicar que o jogador está correndo, também retorna true ou false. `RunSpeed` indica a velocidade enquanto correndo, num valor float, inicialmente definido como 9 (obviamente será maior que o valor da caminhada normal). `runningKey` indicará a tecla Shift Esquerdo como a que ativará a corrida. E por fim, uma variável rigidbody. Em seguida, ele cria uma lista de funções que retorna float, chamada `speedOverrides`, será utilizada mais a frente. No método Awake, ele pega o componente do rigidbody do objeto, antes de qualquer coisa.
 
 
-Num método FixedUpdate() ele indica que a variável IsRunning será verdadeira se o jogador possuir permissão para correr, e se a tecla Shift Esquerdo for ativada. Logo abaixo cria uma variável chamada targetMovingSpeed, indicando que se IsRunning retornar verdadeiro, a variável utilizará runSpeed. Caso contrário, utilizará speed.
+Num método `FixedUpdate()` ele indica que a variável `IsRunning` será verdadeira se o jogador possuir permissão para correr, e se a tecla Shift Esquerdo for ativada. Logo abaixo cria uma variável chamada `targetMovingSpeed`, indicando que se `IsRunning` retornar verdadeiro, a variável utilizará `runSpeed`. Caso contrário, utilizará speed.
 
-Em seguida, uma condição dizendo que, se speedOverrides possuir alguma função (ser maior que zero), irá acessar a última função na lista e atribuir seu valor a targetMovingSpeed.
+Em seguida, uma condição dizendo que, se `speedOverrides` possuir alguma função (ser maior que zero), irá acessar a última função na lista e atribuir seu valor a `targetMovingSpeed`.
 
-Por último, ele utiliza GetAxis na horizontal e vertical, multiplicando pela velocidade (targetMovingSpeed). Isso se refere as teclas de movimento AWSD, ou as setas do teclado. A última linha permite que o personagem se mova fisicamente pelo cenário, indo na direção que o jogador estiver olhando.
+Por último, ele utiliza `GetAxis` na horizontal e vertical, multiplicando pela velocidade `(targetMovingSpeed)`. Isso se refere as teclas de movimento AWSD, ou as setas do teclado. A última linha permite que o personagem se mova fisicamente pelo cenário, indo na direção que o jogador estiver olhando.
+
+
+---
 
 
 ## Jump
 
+```csharp
+
+using UnityEngine;
+
+public class Jump : MonoBehaviour
+{
+    Rigidbody rigidbody;
+    public float jumpStrength = 2;
+    public event System.Action Jumped;
+
+    [SerializeField, Tooltip("Prevents jumping when the transform is in mid-air.")]
+    GroundCheck groundCheck;
+
+
+    void Reset()
+    {
+        // Try to get groundCheck.
+        groundCheck = GetComponentInChildren<GroundCheck>();
+    }
+
+    void Awake()
+    {
+        // Get rigidbody.
+        rigidbody = GetComponent<Rigidbody>();
+    }
+
+    void LateUpdate()
+    {
+        // Jump when the Jump button is pressed and we are on the ground.
+        if (Input.GetButtonDown("Jump") && (!groundCheck || groundCheck.isGrounded))
+        {
+            rigidbody.AddForce(Vector3.up * 70 * jumpStrength);
+            Jumped?.Invoke();
+        }
+    }
+}
+
+```
 Este script possui a função de aplicar o pulo no personagem.
 
-São criadas variáveis para rigidbody e a força do pulo (velocidade com que o personagem sobe no ar), e um evento jumped, que será chamado mais a frente. Em seguida, referencia uma classe groundCheck, e acima dela, mostra uma mensagem no unity, dizendo que a mesma previne que ocorra um pulo no meio do ar.
+São criadas variáveis para rigidbody e a força do pulo (velocidade com que o personagem sobe no ar), e um evento jumped, que será chamado mais a frente. Em seguida, referencia uma classe `groundCheck`, e acima dela, mostra uma mensagem no unity, dizendo que a mesma previne que ocorra um pulo no meio do ar.
 
-No método Void Reset(), ele pega o componente do script GroundCheck (o qual confere se o jogador está ou não no chão, para impedir o pulo no ar). E logo abaixo, no método Awake(), ele pega o componente rigidbody e o liga à variável de mesmo nome.
+No método `Void Reset()`, ele pega o componente do script `GroundCheck` (o qual confere se o jogador está ou não no chão, para impedir o pulo no ar). E logo abaixo, no método `Awake()`, ele pega o componente rigidbody e o liga à variável de mesmo nome.
 
-![image](https://github.com/user-attachments/assets/ba7c67b1-fe99-4208-bd63-bed40d09ad16)
+No método `LateUpdate()`, ele então confere se o jogador apertou a tecla de pulo (barra de espaço no padrão do unity), e se se ele está ou não no chão. Se as condições forem atingidas, ele aplica uma força vertical para cima, permitindo o pulo com física, multiplicando por um valor para intensidade do pulo.  E por fim, ativa o evento jumped, criado no começo do script.
 
-No método LateUpdate(), ele então confere se o jogador apertou a tecla de pulo (barra de espaço no padrão do unity), e se se ele está ou não no chão. Se as condições forem atingidas, ele aplica uma força vertical para cima, permitindo o pulo com física, multiplicando por um valor para intensidade do pulo.  E por fim, ativa o evento jumped, criado no começo do script.
-
-![image](https://github.com/user-attachments/assets/f02629d6-42a5-4382-be54-64f43af51cc2)
+---
 
 ## Crouch
 
+```csharp
+using UnityEngine;
+
+public class Crouch : MonoBehaviour
+{
+    public KeyCode key = KeyCode.LeftControl;
+
+    [Header("Slow Movement")]
+    [Tooltip("Movement to slow down when crouched.")]
+    public FirstPersonMovement movement;
+    [Tooltip("Movement speed when crouched.")]
+    public float movementSpeed = 2;
+
+    [Header("Low Head")]
+    [Tooltip("Head to lower when crouched.")]
+    public Transform headToLower;
+    [HideInInspector]
+    public float? defaultHeadYLocalPosition;
+    public float crouchYHeadPosition = 1;
+    
+    [Tooltip("Collider to lower when crouched.")]
+    public CapsuleCollider colliderToLower;
+    [HideInInspector]
+    public float? defaultColliderHeight;
+
+    public bool IsCrouched { get; private set; }
+    public event System.Action CrouchStart, CrouchEnd;
+
+
+    void Reset()
+    {
+        // Try to get components.
+        movement = GetComponentInParent<FirstPersonMovement>();
+        headToLower = movement.GetComponentInChildren<Camera>().transform;
+        colliderToLower = movement.GetComponentInChildren<CapsuleCollider>();
+    }
+
+    void LateUpdate()
+    {
+        if (Input.GetKey(key))
+        {
+            // Enforce a low head.
+            if (headToLower)
+            {
+                // If we don't have the defaultHeadYLocalPosition, get it now.
+                if (!defaultHeadYLocalPosition.HasValue)
+                {
+                    defaultHeadYLocalPosition = headToLower.localPosition.y;
+                }
+
+                // Lower the head.
+                headToLower.localPosition = new Vector3(headToLower.localPosition.x, crouchYHeadPosition, headToLower.localPosition.z);
+            }
+
+            // Enforce a low colliderToLower.
+            if (colliderToLower)
+            {
+                // If we don't have the defaultColliderHeight, get it now.
+                if (!defaultColliderHeight.HasValue)
+                {
+                    defaultColliderHeight = colliderToLower.height;
+                }
+
+                // Get lowering amount.
+                float loweringAmount;
+                if(defaultHeadYLocalPosition.HasValue)
+                {
+                    loweringAmount = defaultHeadYLocalPosition.Value - crouchYHeadPosition;
+                }
+                else
+                {
+                    loweringAmount = defaultColliderHeight.Value * .5f;
+                }
+
+                // Lower the colliderToLower.
+                colliderToLower.height = Mathf.Max(defaultColliderHeight.Value - loweringAmount, 0);
+                colliderToLower.center = Vector3.up * colliderToLower.height * .5f;
+            }
+
+            // Set IsCrouched state.
+            if (!IsCrouched)
+            {
+                IsCrouched = true;
+                SetSpeedOverrideActive(true);
+                CrouchStart?.Invoke();
+            }
+        }
+        else
+        {
+            if (IsCrouched)
+            {
+                // Rise the head back up.
+                if (headToLower)
+                {
+                    headToLower.localPosition = new Vector3(headToLower.localPosition.x, defaultHeadYLocalPosition.Value, headToLower.localPosition.z);
+                }
+
+                // Reset the colliderToLower's height.
+                if (colliderToLower)
+                {
+                    colliderToLower.height = defaultColliderHeight.Value;
+                    colliderToLower.center = Vector3.up * colliderToLower.height * .5f;
+                }
+
+                // Reset IsCrouched.
+                IsCrouched = false;
+                SetSpeedOverrideActive(false);
+                CrouchEnd?.Invoke();
+            }
+        }
+    }
+
+
+    #region Speed override.
+    void SetSpeedOverrideActive(bool state)
+    {
+        // Stop if there is no movement component.
+        if(!movement)
+        {
+            return;
+        }
+
+        // Update SpeedOverride.
+        if (state)
+        {
+            // Try to add the SpeedOverride to the movement component.
+            if (!movement.speedOverrides.Contains(SpeedOverride))
+            {
+                movement.speedOverrides.Add(SpeedOverride);
+            }
+        }
+        else
+        {
+            // Try to remove the SpeedOverride from the movement component.
+            if (movement.speedOverrides.Contains(SpeedOverride))
+            {
+                movement.speedOverrides.Remove(SpeedOverride);
+            }
+        }
+    }
+
+    float SpeedOverride() => movementSpeed;
+    #endregion
+}
+
+```
+
 Este script é responsável pela função do personagem andar agachado.
 
-Ele inicia definindo a tecla Ctrl Esquerdo, como a que ativará a mecânica de agachar. Logo depois, alguns títulos para organizar os elementos públicos no Inspector do unity. Primeiramente, a variável movement, usando de referência o script FirstPersonMovement, e uma variável movementSpeed com valor 2. Essas duas respectivamente, irão dizer que a velocidade será diminuída ao agachar, e então atribui uma nova velocidade ao jogador (no caso, 2).
+Ele inicia definindo a tecla Ctrl Esquerdo, como a que ativará a mecânica de agachar. Logo depois, alguns títulos para organizar os elementos públicos no Inspector do unity. Primeiramente, a variável movement, usando de referência o script `FirstPersonMovement`, e uma variável `movementSpeed` com valor 2. Essas duas respectivamente, irão dizer que a velocidade será diminuída ao agachar, e então atribui uma nova velocidade ao jogador (no caso, 2).
 
 Em seguida, ele pega o objeto que representa a cabeça/câmera do personagem, armazena sua altura original, e então dá uma nova posição para ela enquanto agachado. Novamente com títulos e mensagens organizando no Inspector do unity.
 
-Após a cabeça, ele referencia o collider do objeto, que será ajustado, e então armazena a colisão original. Por último, cria uma propriedade IsCrouched, que retornará true ou false, podendo ser alterada apenas por essa classe. E em seguida, dois eventos que serão chamados quando o jogador agachar e levantar (CrouchStart e CrouchEnd).
+Após a cabeça, ele referencia o collider do objeto, que será ajustado, e então armazena a colisão original. Por último, cria uma propriedade `IsCrouched`, que retornará true ou false, podendo ser alterada apenas por essa classe. E em seguida, dois eventos que serão chamados quando o jogador agachar e levantar `(CrouchStart e CrouchEnd)`.
 
-![image](https://github.com/user-attachments/assets/09a90554-5206-450e-bbad-d41dd42974d3)
-
-Após declaradas as variáveis, no primeiro método Void Reset(), ele pega os componentes do script FirstPersonMovement, para o movimento. Do script Camera (o qual é responsável pela visão em primeira pessoa do jogador), para a altura da cabeça do personagem. E por último o collider do objeto, para a nova colisão.
+Após declaradas as variáveis, no primeiro método Void Reset(), ele pega os componentes do script `FirstPersonMovement`, para o movimento. Do script Camera (o qual é responsável pela visão em primeira pessoa do jogador), para a altura da cabeça do personagem. E por último o collider do objeto, para a nova colisão.
 
 ![image](https://github.com/user-attachments/assets/762a0cc3-da6a-4967-a538-f627000b412a)
 
-No método LateUpdate(), ele confere se a tecla Ctrl Esquerdo está sendo apertada, confere se o código de abaixar a cabeça foi executado. Caso não tenha, ele salva uma vez a posição original onde ela estava. Caso tenha, ele então coloca a cabeça na nova posição, enquanto agachado.
+No método `LateUpdate()`, ele confere se a tecla Ctrl Esquerdo está sendo apertada, confere se o código de abaixar a cabeça foi executado. Caso não tenha, ele salva uma vez a posição original onde ela estava. Caso tenha, ele então coloca a cabeça na nova posição, enquanto agachado.
 
 O código confere se há um collider, então garante que a sua altura original seja armazenada uma vez.
 
-![image](https://github.com/user-attachments/assets/07a0982e-15f4-4c80-aacc-d0f81956ae90)
 
-É criada uma variável loweringAmount, que dirá o quanto o personagem vai se abaixar. Em seguida, se a altura da cabeça foi salva, ele calcula a altura original, menos a altura agachado. Caso não tenha sido salva, ele apenas diminui a altura do colisor pela metade, garantindo o funcionamento.
+É criada uma variável `loweringAmount`, que dirá o quanto o personagem vai se abaixar. Em seguida, se a altura da cabeça foi salva, ele calcula a altura original, menos a altura agachado. Caso não tenha sido salva, ele apenas diminui a altura do colisor pela metade, garantindo o funcionamento.
 
 Logo abaixo, ajusta a altura do colisor, de forma que não seja negativa. E por último, ajeita o centro, para mantê-lo alinhado ao corpo.
 
-Se o jogador ainda não estiver agachado, efine então IsCrouched como true, reduz a velocidade, e ativa o evento CrouchStart.
+Se o jogador ainda não estiver agachado, efine então `IsCrouched` como true, reduz a velocidade, e ativa o evento `CrouchStart`.
 
-![image](https://github.com/user-attachments/assets/292ce1d5-af8f-4bf9-99f1-2d65f4333ec9)
 
 Por fim, esta parte do código cuidará da parte onde o jogador se levanta novamente.
 
 Se ele estiver agachado, ele retorna a cabeça/câmera para a posição original. Após a câmera, ele retorna o colisor para a posição original também, alinhando seu centro novamente.
 
-Ele então define IsCrouched como false, cancela o modificador da velocidade, fazendo-a voltar para seu estado original, e então ativa o evento de CroucnEnd, indicando o fim do estado de agachado do personagem.
+Ele então define `IsCrouched` como false, cancela o modificador da velocidade, fazendo-a voltar para seu estado original, e então ativa o evento de `CroucnEnd`, indicando o fim do estado de agachado do personagem.
 
-![image](https://github.com/user-attachments/assets/45eceef5-7a74-4c29-abeb-c86b109dc342)
 
 ---
 
