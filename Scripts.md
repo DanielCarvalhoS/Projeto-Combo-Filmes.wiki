@@ -1,4 +1,4 @@
-## PERSONAGEMCOLISAO
+## PersonagemColisao
 
 ```csharp
 
@@ -136,7 +136,7 @@ public class personagemColisao : MonoBehaviour
 ---
 
 
-## barraVida
+## BarraVida
 
 Esse é o Script que faz com que o Slider diminua junto da vida do jogador. É utilizado junto do personagemColisao nas fases 3, 4 e 5.
 
@@ -148,7 +148,7 @@ Após a criação da classe, é criada uma variável para ela, nomeada "barra". 
 
 <img width="339" height="243" alt="image" src="https://github.com/user-attachments/assets/a4444b2b-aeed-4049-8cd1-4cc7f6431322" />
 
-## menuBotao
+## MenuBotao
 
 Script utilizado para os botões das UI em geral, é utilizado nas cenas 3, 4 e 5.
 
