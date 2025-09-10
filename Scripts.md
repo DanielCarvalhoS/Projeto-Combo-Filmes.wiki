@@ -117,22 +117,24 @@ public class personagemColisao : MonoBehaviour
 - Inicialmente é criada uma classe Jogador, na qual através de um construtor de mesmo nome, daremos um valor a vida inicial do personagem `(vidaInicio)`, essa sendo armazenada em `"life"`. A variável do tipo `Int "life"` é publica para visualização, mas só pode ser alterada ao criar uma instância de Jogador, através do vidaInicio. Logo em seguida são criados os métodos `"PerdeVida()"` e `"Derrotado()"`. O primeiro possui a função de retirar vidas do jogador, subtraindo-a em 1. Já o segundo possui a função de indicar que a vida do jogador é igual ou menor que 0, utilizando `"return"`, que irá retornar o valor como false ou true.
 
 
-Após a criação da classe, são criadas algumas variáveis para vida, colisão, derrota e para a tela de game over. Uma variável jogador para a classe Jogador. Uma chamada barra, para chamar o script `barraVida`. Outra chamada life para vida com o valor definido como 4, a qual será utilizada pelo script da barra de vida. Uma booleana nomeada gameOver para a derrota, definida como false. E duas do tipo gameObject públicas, para a barra de vida e tela de derrota, as quais foram arrastadas pelo inspector do Unity.
+- Após a criação da classe, são criadas algumas variáveis para vida, colisão, derrota e para a tela de game over. Uma variável jogador para a classe Jogador. Uma chamada barra, para chamar o script `barraVida`. Outra chamada life para vida com o valor definido como 4, a qual será utilizada pelo script da barra de vida. Uma booleana nomeada gameOver para a derrota, definida como false. E duas do tipo gameObject públicas, para a barra de vida e tela de derrota, as quais foram arrastadas pelo inspector do Unity.
 
-No método Start, a classe jogador é instanciada é o valor 4 é definido para life. Em seguida, chamamos o método `vidaMaxima` do script `barraVida`, utilizando life de parâmetro. Essa última serve para, como o nome diz, definir qual será o número da vida máxima do jogador no `Slider`. Por último, definimos o painel que mostra a tela de vida como verdadeiro, e o da tela de derrota como falso, para escondê-la durante a gameplay.
-
-
-Em seguida, vamos ao método `"OnCollisionEnter"`, que dirá o que vai acontecer com o jogador ao entrar em colisão. Primeiramente, é imposta uma situação onde ao entrar em contato com um objeto, ele irá buscar sua Tag. Caso a Tag seja `"obstaculo"` (como o nome já diz, é referente aos obstáculos no cenário), ele puxará o método `"PerdeVida()"` usando a variável jogador, logo depois puxando o método `mudarHp` do Script `barraVida`, o qual diminui a vida no Slider utilizando a vida do jogador como parâmetro. Se o método "Derrotado()" for verdadeiro, a variável gameOver será definida como verdadeira, funcionando para puxar a tela de derrota (Sua função será explicada ao longo do código). E por fim, caso a Tag seja "tesouro" (referente ao baú, o objetivo da fase), o jogo irá carregar a cena da próxima fase.
-
-Em seguida, vamos para as colisões de derrota e vitória da fase 4. Onde ao colidir com a saída falsa, nomeada com a Tag `"saidaF"`, gameOver é definida como true. Caso colida com a saída verdadeira, nomeada com a Tag `"saidaV"`, o jogo carregará a próxima e última fase.
+- No método Start, a classe jogador é instanciada é o valor 4 é definido para life. Em seguida, chamamos o método `vidaMaxima` do script `barraVida`, utilizando life de parâmetro. Essa última serve para, como o nome diz, definir qual será o número da vida máxima do jogador no `Slider`. Por último, definimos o painel que mostra a tela de vida como verdadeiro, e o da tela de derrota como falso, para escondê-la durante a gameplay.
 
 
-A próxima parte, após o switch, define o que ocorre quando a variável gameOver retorna como true. Caso ocorra o game over, `time.scale` é definido como 0 para pausar o jogo. Em seguida, os scripts de movimento, agachar, pulo, câmera e zoom são desabilitados, para que o jogador não possa interagir com o jogo enquanto a tela de derrota for mostrada. Por último, o cursor do mouse é habilitado para permitir a interação com os botões, e então o método mostrarTela é chamado.
+- Em seguida, vamos ao método `"OnCollisionEnter"`, que dirá o que vai acontecer com o jogador ao entrar em colisão. Primeiramente, é imposta uma situação onde ao entrar em contato com um objeto, ele irá buscar sua Tag. Caso a Tag seja `"obstaculo"` (como o nome já diz, é referente aos obstáculos no cenário), ele puxará o método `"PerdeVida()"` usando a variável jogador, logo depois puxando o método `mudarHp` do Script `barraVida`, o qual diminui a vida no Slider utilizando a vida do jogador como parâmetro. Se o método "Derrotado()" for verdadeiro, a variável gameOver será definida como verdadeira, funcionando para puxar a tela de derrota (Sua função será explicada ao longo do código). E por fim, caso a Tag seja "tesouro" (referente ao baú, o objetivo da fase), o jogo irá carregar a cena da próxima fase.
+
+- Em seguida, vamos para as colisões de derrota e vitória da fase 4. Onde ao colidir com a saída falsa, nomeada com a Tag `"saidaF"`, gameOver é definida como true. Caso colida com a saída verdadeira, nomeada com a Tag `"saidaV"`, o jogo carregará a próxima e última fase.
 
 
-Finalizando o Script, o método `mostrarTela` inverte o que foi definido no método Start. Definindo o painel da barra de vida como false, e a tela de derrota como true, escondendo a vida enquanto a tela de derrota aparece.
+- A próxima parte, após o switch, define o que ocorre quando a variável gameOver retorna como true. Caso ocorra o game over, `time.scale` é definido como 0 para pausar o jogo. Em seguida, os scripts de movimento, agachar, pulo, câmera e zoom são desabilitados, para que o jogador não possa interagir com o jogo enquanto a tela de derrota for mostrada. Por último, o cursor do mouse é habilitado para permitir a interação com os botões, e então o método mostrarTela é chamado.
+
+
+- Finalizando o Script, o método `mostrarTela` inverte o que foi definido no método Start. Definindo o painel da barra de vida como false, e a tela de derrota como true, escondendo a vida enquanto a tela de derrota aparece.
+
 
 ---
+
 
 ## barraVida
 
