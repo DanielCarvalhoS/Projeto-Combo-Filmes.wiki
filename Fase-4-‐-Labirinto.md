@@ -84,6 +84,14 @@ A velocidade de movimento enquanto agachado foi alterada para 5 no unity.
 # Vídeo
 
 
+https://github.com/user-attachments/assets/9ca928ec-79d4-4086-8532-42f5a61dae9f
+
+
+https://github.com/user-attachments/assets/8b7b4c5e-9601-4193-be0f-7f655abb67fa
+
+
+https://github.com/user-attachments/assets/1d856c53-7669-4001-a8b1-cada87a142d4
+
 
 ---
 
