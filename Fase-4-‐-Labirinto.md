@@ -7,7 +7,7 @@
 # Cena
 ## Descrição
 
-A cena é a continuação direta da cena 3. Ao pegar o tesouro, o jogador precisa sair do local, uma parede se abre ao fim do corredor. Para escapar, ele precisa passar pelo labirinto, onde existem duas saídas, uma verdadeira e outra falsa. Caso o jogador passe pela saída falsa, é fim de jogo. E obviamente, se passar pela verdadeira, passa para a próxima e última fase.
+A cena é a continuação direta da cena 3. Ao pegar o tesouro, o jogador precisa sair do local, uma parede se abre ao fim do corredor. Para escapar, ele precisa passar pelo labirinto, onde existem duas saídas, uma verdadeira e outra falsa. Caso o jogador passe pela saída falsa, é fim de jogo. E obviamente, se passar pela verdadeira, passa para a próxima e última fase. Enquanto vaga pelo labirinto, esqueletos perseguem o jogador.
 
 A fase foi desenvolvida com assets da `Assets Store`, a maioria deles reutilizados da fase 3, tendo em mente que ambas as fazes se passam no mesmo local na narrativa. Colisões foram utilizadas para as saídas falsa e verdadeira.
 
@@ -29,7 +29,7 @@ A fase foi desenvolvida com assets da `Assets Store`, a maioria deles reutilizad
 
 ## [PersonagemColisao](https://github.com/DanielCarvalhoS/Projeto-Combo-Filmes/wiki/Scripts#personagemcolisao)
 
-A função do script para essa fase consiste em, diminuir a vida do jogador sempre que colidir com um obstáculo. O número máximo de vidas do jogador é 4.
+A função do script consiste em, diminuir a vida do jogador sempre que colidir com um obstáculo. O número máximo de vidas do jogador é 4.
 
 ---
 
