@@ -2,6 +2,8 @@
  > `Projeto:`
 >- Dupla: Christian Varandas e Daniel Carvalho
 
+---
+
 # Cena
 
 ## Descrição
@@ -9,6 +11,8 @@
 A cena é a continuação direta da cena 3. Ao pegar o tesouro, o jogador precisa sair do local, uma parede se abre ao fim do corredor. Para escapar, ele precisa passar pelo labirinto, onde existem duas saídas, uma verdadeira e outra falsa. Caso o jogador passe pela saída falsa, é fim de jogo. E obviamente, se passar pela verdadeira, passa para a próxima e última fase.
 
 A fase foi desenvolvida com assets da Assets Store, a maioria deles reutilizados da fase 3, tendo em mente que ambas as fazes se passam no mesmo local na narrativa. Colisões foram utilizadas para as saídas falsa e verdadeira.
+
+---
 
 ## Assets utilizados
 
@@ -21,7 +25,7 @@ A fase foi desenvolvida com assets da Assets Store, a maioria deles reutilizados
 | Inimigo | ![image](https://github.com/user-attachments/assets/be8cc9ca-fa49-4c1f-a10a-6bb870aef2f0) |
 | SpikeTrapD | ![image](https://github.com/user-attachments/assets/fbcbef46-f180-4271-be86-836f3b47918d) 
 
-
+---
 
 # Scripts
 
