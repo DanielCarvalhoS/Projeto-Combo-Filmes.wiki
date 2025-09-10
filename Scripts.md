@@ -236,3 +236,179 @@ Ele então define IsCrouched como false, cancela o modificador da velocidade, fa
 
 ![image](https://github.com/user-attachments/assets/45eceef5-7a74-4c29-abeb-c86b109dc342)
 
+---
+
+## StatusInimigo
+
+```csharp
+
+using UnityEngine;
+using UnityEngine.AI;
+using UnityEngine.SceneManagement;
+
+public class StatusInimigo
+{
+    public float Velocidade { get; set; }
+    public float AlcanceDeteccao { get; set; }
+    public float AlcanceColisao { get; set; }
+
+    private NavMeshAgent agent;
+
+    public StatusInimigo(float velocidade, float alcanceDeteccao, float alcanceColisao, NavMeshAgent agent)
+    {
+        this.Velocidade = velocidade;
+        this.AlcanceDeteccao = alcanceDeteccao;
+        this.AlcanceColisao = alcanceColisao;
+        this.agent = agent;
+
+        this.agent.speed = Velocidade;
+    }
+
+    // Perseguir com Raycast (linha de visão)
+    public void Perseguir(Transform inimigo, Transform player)
+    {
+        float distancia = Vector3.Distance(inimigo.position, player.position);
+
+        if (distancia <= AlcanceDeteccao)
+        {
+            // Direção até o player
+            Vector3 direcao = (player.position - inimigo.position).normalized;
+
+            // Lança um Raycast do inimigo até o player
+            if (Physics.Raycast(inimigo.position + Vector3.up * 1.0f, direcao, out RaycastHit hit, AlcanceDeteccao))
+            {
+                if (hit.collider.CompareTag("Player"))
+                {
+                    // Só segue se enxergar o player
+                    agent.SetDestination(player.position);
+                }
+            }
+        }
+    }
+
+    // Se encostar no player, derrota
+    public void VerificarColisao(Transform inimigo, Transform player)
+    {
+        float distancia = Vector3.Distance(inimigo.position, player.position);
+
+        if (distancia <= AlcanceColisao)
+        {
+            Debug.Log("Inimigo alcançou o player!");
+            //SceneManager.LoadScene("Fase 4");
+        }
+    }
+}
+
+```
+
+---
+
+## InimigoBase
+
+```csharp
+
+using UnityEngine;
+using UnityEngine.AI;
+
+public class InimigoBase : MonoBehaviour
+{
+    private StatusInimigo enemy;
+    private NavMeshAgent agent;
+    public Transform player;
+
+    void Start()
+    {
+        agent = GetComponent<NavMeshAgent>();
+
+        // Exemplo: velocidade 3, detecção 10, colisão 1.5
+        enemy = new StatusInimigo(30f, 35f, 1.5f, agent);
+
+        if (player == null)
+        {
+            GameObject obj = GameObject.FindGameObjectWithTag("Player");
+            if (obj != null) player = obj.transform;
+        }
+    }
+
+    void Update()
+    {
+        if (player == null) return;
+
+        enemy.Perseguir(transform, player);
+        enemy.VerificarColisao(transform, player);
+    }
+}
+
+```
+
+---
+
+## ChaoFalso
+
+```csharp
+
+using UnityEngine;
+
+public class ChaoFalso : MonoBehaviour
+{
+    public float delay = 0.5f; // tempo antes de cair
+    private Rigidbody rb;
+    private Joint joint;
+
+    void Start()
+    {
+        rb = GetComponent<Rigidbody>();
+        joint = GetComponent<Joint>();
+    }
+
+    void OnCollisionEnter(Collision collision)
+    {
+        if (collision.gameObject.CompareTag("Player"))
+        {
+            Invoke(nameof(SoltaChao), delay);
+        }
+    }
+
+    void SoltaChao()
+    {
+        if (joint != null)
+        {
+            rb.isKinematic = false; // deixa cair
+        }
+    }
+}
+
+```
+
+---
+
+
+## FinalVideo 
+
+```csharp
+
+using UnityEngine;
+using UnityEngine.Video;
+using UnityEngine.SceneManagement;
+
+public class FinalVideo : MonoBehaviour
+{
+    public VideoPlayer videoPlayer; 
+    public string cenaMenu = "Menu"; 
+
+    void Start()
+    {
+        // Quando o vídeo terminar, chama a função OnVideoEnd
+        videoPlayer.loopPointReached += OnVideoEnd;
+    }
+
+    void OnVideoEnd(VideoPlayer vp)
+    {
+        SceneManager.LoadScene(cenaMenu); // carrega a cena do Menu
+    }
+}
+
+```
+
+---
+
