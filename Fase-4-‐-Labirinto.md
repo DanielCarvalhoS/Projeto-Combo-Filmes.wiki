@@ -54,7 +54,7 @@ Os scripts a seguir foram pegos da `Asset Store`, para o movimento do jogador, v
 ## [FirstPersonMovement](https://github.com/DanielCarvalhoS/Projeto-Combo-Filmes/wiki/Scripts#firstpersonmovement)
 
 Script responsável pela movimentação do personagem.
-A velocidade foi alterada no unity para 10, e a velocidade de corrida para o dobro.
+A velocidade foi alterada no unity para 20, e a velocidade de corrida para o dobro.
 
 
 <img width="318" height="158" alt="image" src="https://github.com/user-attachments/assets/a2dcfe7d-15ee-4098-9cc1-5d7599ed0154" />
