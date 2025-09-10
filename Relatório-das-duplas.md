@@ -30,3 +30,5 @@ Dupla desenvolveu a fase 4, continuação direta da terceira, na qual o jogador 
 
 
 ## Gabriel Barbosa e Nicollas Lemes
+
+`Nicollas Lemes`: Fiquei responsável por criar a cena 2 junto com o Gabriel, onde meu papel foi criar o ambiente de cena e construção de narrativa dentro da mesma enquanto os Scripts eram respectivamente criados e atualizados pelo Gabriel. Também fiquei de pesquisar músicas e sfx para o jogo afim de dar uma imersão a mais ao jogador
