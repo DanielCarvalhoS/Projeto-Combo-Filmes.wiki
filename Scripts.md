@@ -4,7 +4,116 @@ O código a seguir tem como principal função lidar com a vida, colisões e as 
 
 Inicialmente é criada uma classe Jogador, na qual através de um construtor de mesmo nome, daremos um valor a vida inicial do personagem (vidaInicio), essa sendo armazenada em "life". A variável do tipo Int "life" é publica para visualização, mas só pode ser alterada ao criar uma instância de Jogador, através do vidaInicio. Logo em seguida são criados os métodos "PerdeVida()" e "Derrotado()". O primeiro possui a função de retirar vidas do jogador, subtraindo-a em 1. Já o segundo possui a função de indicar que a vida do jogador é igual ou menor que 0, utilizando "return", que irá retornar o valor como false ou true.
 
-<img width="360" height="387" alt="image" src="https://github.com/user-attachments/assets/4cb510cc-210a-4af9-a006-78ad3d1763a1" />
+```csharp
+
+using UnityEngine;
+using UnityEngine.SceneManagement;
+using UnityEngine.UI;
+
+
+
+public class personagemColisao : MonoBehaviour
+{
+
+    public class Jogador
+    {
+        public int life { get; private set; }
+
+        public Jogador(int vidaInicio)
+        {
+            life = vidaInicio;
+        }
+
+        public void PerdeVida()
+        {
+            life -= 1;
+
+        }
+
+        public bool Derrotado()
+        {
+            return life <= 0;
+        }
+
+    }
+
+    private Jogador jogador;
+
+    public barraVida barra;
+    public int life = 4;
+    public bool gameOver = false;
+    public GameObject painelVida;
+    public GameObject painelDerrota;
+
+
+    void Start()
+    {
+        Debug.Log("rodou o start");
+        jogador = new Jogador(4); //vida inicial
+        barra.vidaMaxima(life);
+
+        painelVida.SetActive(true);
+        painelDerrota.SetActive(false);
+    }
+
+    void OnCollisionEnter(Collision collision)
+    {
+
+        switch (collision.gameObject.tag)
+        {
+            case "obstaculo":
+                jogador.PerdeVida();
+                barra.mudarHp(jogador.life);
+                Debug.Log("Vidas restantes:" + jogador.life);
+
+                if (jogador.Derrotado())
+                {
+                    //SceneManager.LoadScene("Fase 3");
+                    gameOver = true;
+                }
+                break;
+
+            case "tesouro":
+                SceneManager.LoadScene("Fase 4");
+                break;
+
+            case "saidaF":
+                gameOver = true;
+                Debug.Log("colidiu!");
+                Debug.Log(gameOver);
+                break;
+
+            case "saidaV":
+                SceneManager.LoadScene("Fase 5");
+                break;
+        }
+
+        if (gameOver)
+        {
+            Time.timeScale = 0f;
+
+            GetComponent<FirstPersonMovement>().enabled = false;
+            GetComponent<Jump>().enabled = false;
+            GetComponent<Crouch>().enabled = false;
+            GetComponentInChildren<FirstPersonLook>().enabled = false;
+            GetComponentInChildren<Zoom>().enabled = false;
+
+            Cursor.lockState = CursorLockMode.None;
+            Cursor.visible = true;
+
+            mostrarTela();
+        }
+    }
+
+    void mostrarTela()
+    {
+        painelVida.SetActive(false);
+        painelDerrota.SetActive(true);
+    }
+
+}
+
+```
 
 Após a criação da classe, são criadas algumas variáveis para vida, colisão, derrota e para a tela de game over. Uma variável jogador para a classe Jogador. Uma chamada barra, para chamar o script barraVida. Outra chamada life para vida com o valor definido como 4, a qual será utilizada pelo script da barra de vida. Uma booleana nomeada gameOver para a derrota, definida como false. E duas do tipo gameObject públicas, para a barra de vida e tela de derrota, as quais foram arrastadas pelo inspector do Unity.
 
