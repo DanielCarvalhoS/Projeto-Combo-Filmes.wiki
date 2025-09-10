@@ -32,27 +32,37 @@ A fase foi desenvolvida com assets da `Assets Store`, a maioria deles reutilizad
 
 A função do script para essa fase consiste em, diminuir a vida do jogador sempre que colidir com um obstáculo. O número máximo de vidas do jogador é 4.
 
+---
+
 ## [BarraVida](https://github.com/DanielCarvalhoS/Projeto-Combo-Filmes/wiki/Scripts#barravida)
 
 É utilizado durante a fase para diminuir o valor do Slider (barra de vida) junto da vida do jogador.
 
-## MenuBotao
+---
+
+## [MenuBotao](https://github.com/DanielCarvalhoS/Projeto-Combo-Filmes/wiki/Scripts#menubotao)
 
 Possui sua função na tela de derrota, nos dois botões do painel, de reiniciar e voltar ao menu.
 
-# Scripts da asset store
+---
 
-Os scripts a seguir foram pegos da Asset Store, para o movimento do jogador, vindo com algumas funções de pulo, correr e agachar. Consiste em um controle do jogador em primeira pessoa. Esses scripts já prontos serão algo temporário, utilizados aqui agora pois o foco da cena não é o movimento em si, mas sim a mecânica dos obstáculos. Ao longo do projeto até a data da Mostra, possivelmente serão alterados ou até mesmo descartados, substituídos por scripts nossos. Por isso, estarão documentados aqui os três ligados ao GameObject do jogador.
+# Scripts da `Asset Store`
 
-## FirstPersonMovement
+Os scripts a seguir foram pegos da `Asset Store`, para o movimento do jogador, vindo com algumas funções de pulo, correr e agachar. Consiste em um controle do jogador em primeira pessoa. Esses scripts já prontos serão algo temporário, utilizados aqui agora pois o foco da cena não é o movimento em si, mas sim a mecânica dos obstáculos. Ao longo do projeto até a data da Mostra, possivelmente serão alterados ou até mesmo descartados, substituídos por scripts nossos. Por isso, estarão documentados aqui os três ligados ao GameObject do jogador.
+
+---
+
+## [FirstPersonMovement](https://github.com/DanielCarvalhoS/Projeto-Combo-Filmes/wiki/Scripts#firstpersonmovement)
 
 Script responsável pela movimentação do personagem.
-
 A velocidade foi alterada no unity para 10, e a velocidade de corrida para o dobro.
+
 
 <img width="318" height="158" alt="image" src="https://github.com/user-attachments/assets/a2dcfe7d-15ee-4098-9cc1-5d7599ed0154" />
 
-## Jump
+---
+
+## [Jump](https://github.com/DanielCarvalhoS/Projeto-Combo-Filmes/wiki/Scripts#jump)
 
 Script responsável pelo pulo.
 
@@ -60,7 +70,9 @@ A força do pulo foi alterada no unity para 5
 
 ![image](https://github.com/user-attachments/assets/189a1f2c-fbc6-483c-9fbb-2ed13c784a40)
 
-## Crouch
+---
+
+## [Crouch](https://github.com/DanielCarvalhoS/Projeto-Combo-Filmes/wiki/Scripts#crouch)
 
 Script responsável pelo personagem poder agachar enquanto se movimenta.
 
@@ -68,9 +80,13 @@ A velocidade de movimento enquanto agachado foi alterada para 5 no unity.
 
 ![image](https://github.com/user-attachments/assets/5a762e9b-ab38-480a-8303-140157c6f66f)
 
+---
+
 # Vídeo
 
 
+
+---
 
 # Referências
 
@@ -78,8 +94,11 @@ https://assetstore.unity.com/packages/tools/input-management/mini-first-person-c
 https://assetstore.unity.com/packages/3d/environments/dungeons/low-poly-dungeons-lite-177937
 https://assetstore.unity.com/packages/3d/environments/dungeons/dungeon-low-poly-toon-battle-arena-tower-defense-pack-109791
 
+---
+
+
 # Avaliação da dupla
 
 `Christian Varandas`: Fiz o cenário da fase reutilizando assets da anterior, tendo em mente que fazem parte do mesmo local na narrativa. Coloquei as colisões nas saída falsa e na verdadeira, arrumando o script do personagemColisao. Para que assim, ao colidir com a saída falsa, fosse puxada a tela de derrota, e ao colidir com a verdadeira, carregasse a próxima fase. Trabalhei também na UI da tela de derrota e no código da mesma, fazendo com que o jogo pause quando esta for mostrada, e volte ao normal clicando no botão de reiniciar.
 <br>
-`Daniel Carvalho`:
+`Daniel Carvalho`: Eu efetuei o melhoramento do cenário. Fiz o script para o `Inimigo` e também para o `Joint` na qual foi utilizado para as armadilhas. Para os inimigos se movimentarem eu apliquei o NavMesh para a IA do NPC conseguir se movimentar pelas áreas específicas. Também modifiquei o ambiente, adicionando uma iluminação diferente e também colocando um "fog" para que o ambiente ficasse mais "sombrio".
