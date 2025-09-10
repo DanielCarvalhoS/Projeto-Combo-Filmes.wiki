@@ -4,7 +4,7 @@
 
 Dupla foi responsável pelo desenvolvimento da fase 3, a qual consiste em passar pelas ruínas e chegar ao baú, desviando dos obstáculos no caminho.
 
-`Nicollas Lemes`: Nicollas ajudou com a codificação e me tirou muitas dúvidas durante o desenvolvimento da cena.
+`Nicollas Lemes`: Nicollas ajudou principalmente com a codificação durante o desenvolvimento da cena.
 <br>
 
 `Christian Varandas`: Contribuí com ideias para jogabilidade e na construção do mapa, adicionando colisões onde necessário e posicionando os obstáculos para uma boa jogabilidade.
