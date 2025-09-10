@@ -90,9 +90,11 @@ A velocidade de movimento enquanto agachado foi alterada para 5 no unity.
 
 # Referências
 
-https://assetstore.unity.com/packages/tools/input-management/mini-first-person-controller-174710
-https://assetstore.unity.com/packages/3d/environments/dungeons/low-poly-dungeons-lite-177937
-https://assetstore.unity.com/packages/3d/environments/dungeons/dungeon-low-poly-toon-battle-arena-tower-defense-pack-109791
+| Ideia | Links |
+| --- | --- |
+| Controle de personagem | [Mini-First-Person-Controller](https://assetstore.unity.com/packages/tools/input-management/mini-first-person-controller-174710) |
+| Dungeon | [Low-Poly-Dungeon-Lite](https://assetstore.unity.com/packages/3d/environments/dungeons/low-poly-dungeons-lite-177937
+| Dungeon Objetos | [Toon-Battle-Arena-Tower-Defense-Pack](https://assetstore.unity.com/packages/3d/environments/dungeons/dungeon-low-poly-toon-battle-arena-tower-defense-pack-109791)
 
 ---
 
