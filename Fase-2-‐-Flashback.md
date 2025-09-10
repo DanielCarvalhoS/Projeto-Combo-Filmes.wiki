@@ -42,8 +42,133 @@ A única alteração feita foi usada para essa fase <br>
 <img width="414" height="163" alt="parte 2movi" src="https://github.com/user-attachments/assets/d11b9187-e810-4bd9-a794-5bc298e8693c" /> <br>
 - Quando o jogador colidir com o GameObject de tag `Mestre` o texto do objetivo irá sumir e irá aparecer o diálogo
 
+## Dialogos
+```csharp
+
+public class Dialogo : MonoBehaviour
+{
+
+    [SerializeField] public Transform dialogo1;
+    [SerializeField] public Transform dialogo2;
+    public string Fase2_2;
+
+
+    public void Falas()
+    {
+        dialogo1.gameObject.SetActive(false);
+        dialogo2.gameObject.SetActive(true);
+    }
+
+    public void Falas2()
+    {
+        dialogo2.gameObject.SetActive(false);
+        Time.timeScale = 1;
+        SceneManager.LoadScene(Fase2_2);
+    }
+}
+
+
+```
+
+- Primeiro são definidos os transforms, que irão servir para pegar os dialogos. Além do Fase2_2 que servirá para chamar a outra parte da cena. <br>
+- O `Falas()` é usado para a troca de dialogo do mestre com o personagem. <br>
+- O `Falas2()` é usado para terminar o dialogo do mestre e trocar de cena. <br>
+
+## Cronometro
+
+```csharp
+
+public class CRONOMETRO : MonoBehaviour
+{
+    public Transform crono;
+    public Transform gameOver;
+    [SerializeField] TextMeshProUGUI timerText;
+    public float tempoAtual;
+
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+        
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        Tempo();
+    }
+    public void Tempo()
+    {
+        tempoAtual -= 1 * Time.deltaTime;
+        int minutos = Mathf.FloorToInt(tempoAtual / 60);
+        int segundos = Mathf.FloorToInt(tempoAtual % 60);
+        timerText.text = string.Format("{0:00}:{1:00}", minutos, segundos);
+
+        if (tempoAtual <= 0)
+        {
+            crono.gameObject.SetActive(false);
+            tempoAtual = 0;
+            gameOver.gameObject.SetActive(true); 
+        }
+    }
+}
+
+```
+
+- Primeiro é definido as variáveis que serão usadas para criar o cronometro; <br>
+- No `Tempo()` é definido que o tempoAtual irá diminuir 1 segundo sempre. Depois é definido o formato que o tempo irá aparecer na tela; <br>
+- No 'if' é colocado que caso o tempo seja menor ou igual a zero, o cronometro irá sumir e a tela de Game Over irá aparecer.
+
+## Raycast
+
+```csharp
+
+public class Raycast : MonoBehaviour
+{
+    Ray ray;
+    RaycastHit hitdata;
+
+
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        if (Input.GetKey(KeyCode.Mouse0))
+        {
+            ray = Camera.main.ScreenPointToRay(Input.mousePosition);
+            Lancar(ray);
+        }
+    }
+
+    private void Lancar(Ray ray)
+    {
+       
+        if (Physics.Raycast(ray, out hitdata))
+        {
+            GameObject hitObject = hitdata.transform.gameObject;
+            string tag = hitdata.collider.tag;
+
+
+            if (tag == "alvo")
+            {
+                Destroy(hitObject);
+            }
+        }
+    }
+}
+
+```
+
+- No início do script, são criadas classes para o Raio, Acerto. <br>
+- Void Update: No update, ele mostra que se clicarmos no botão esquerdo do mouse, ele pega a posição do mesmo na tela, e chama o método Lancar. <br>
+- Void Lancar: Nesse método, ele pega a classe do raio. Primeiramente se o alvo for acertado, ele transforma o objeto, e pega sua tag. Por fim, se a tag for "alvo", ele utiliza o comando para destruir o objeto.
+
+
 # Avaliação da dupla
 
-- Para não haver confusão na leitura: A avaliação de um integrante será escrita pelo outro, ou seja, onde estiver o nome de um, o outro integrante que escreveu.<br>
-`Nicollas Lemes`: Nicollas ajudou com a codificação e me tirou muitas dúvidas durante o desenvolvimento da cena.<br>
-`Christian Varandas`: Christian trabalhou principalmente com a parte de jogabilidade e a com a construção gráfica de cena.
+`Nicollas Lemes`: Nicollas ajudou com o desenvolvimento da cena e a montagem do cenário.<br>
+`Gabriel Barbosa`: Gabriel fez a parte de jogabilidade e a codificação.
