@@ -15,7 +15,6 @@ A fase foi desenvolvida com assets da `Assets Store`, a maioria deles reutilizad
 
 ## Assets utilizados
 
-`Assets`
 | Nome | Foto |
 | --- | --- |
 | First Person Controller | ![image](https://github.com/user-attachments/assets/d78cef4f-2114-4ede-bfed-fb8a0e6fef38) |
