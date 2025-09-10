@@ -45,12 +45,14 @@ A fase final do jogo, consiste em um deserto, com casas de um vilarejo destruíd
 
 # Referências
 
-https://assetstore.unity.com/packages/tools/input-management/mini-first-person-controller-174710
-https://assetstore.unity.com/packages/3d/environments/abandoned-buildings-62875
-https://assetstore.unity.com/packages/3d/environments/landscapes/polydesert-107196
-https://assetstore.unity.com/packages/3d/environments/historic/low-poly-wild-west-village-312360
-https://assetstore.unity.com/packages/3d/environments/landscapes/lowpoly-environment-pack-99479
-https://assetstore.unity.com/packages/vfx/shaders/free-skybox-extended-shader-107400
+| Ideias | Links |
+| --- | --- |
+| Controler | ![PersonController]https://assetstore.unity.com/packages/tools/input-management/mini-first-person-controller-174710 |
+| Construções | ![Abandoned-Buildings] ]https://assetstore.unity.com/packages/3d/environments/abandoned-buildings-62875 |
+| Ambiente Deserto | ![Landscapes]https://assetstore.unity.com/packages/3d/environments/landscapes/polydesert-107196 |
+| Cidade LowPoly | ![WildWest-Village]https://assetstore.unity.com/packages/3d/environments/historic/low-poly-wild-west-village-312360 | 
+| Ambiente Deserto2 | ![Enviroment-Pack]https://assetstore.unity.com/packages/3d/environments/landscapes/lowpoly-environment-pack-99479 | 
+| VFX's | ! [SkyboxExtendedShader]https://assetstore.unity.com/packages/vfx/shaders/free-skybox-extended-shader-107400 |
 
 # Avaliação do grupo
 
