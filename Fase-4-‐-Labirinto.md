@@ -18,12 +18,14 @@ A fase foi desenvolvida com assets da Assets Store, a maioria deles reutilizados
 | First Person Controller | ![image](https://github.com/user-attachments/assets/d78cef4f-2114-4ede-bfed-fb8a0e6fef38) |
 | Light_08 | ![image](https://github.com/user-attachments/assets/82f992c1-7855-48bc-8200-23634acd84ab) |
 | Wall_27 | ![image](https://github.com/user-attachments/assets/137b8c34-0b0a-4da7-a55d-3bce32f09cfc) |
-| Inimigo | ![image](https://github.com/user-attachments/assets/be8cc9ca-fa49-4c1f-a10a-6bb870aef2f0)
+| Inimigo | ![image](https://github.com/user-attachments/assets/be8cc9ca-fa49-4c1f-a10a-6bb870aef2f0) |
+| SpikeTrapD | ![image](https://github.com/user-attachments/assets/fbcbef46-f180-4271-be86-836f3b47918d) 
+
 
 
 # Scripts
 
-## PersonagemColisao
+## [PersonagemColisao](https://github.com/DanielCarvalhoS/Projeto-Combo-Filmes/wiki/Scripts#personagemcolisao)
 
 A função do script para essa fase consiste em, diminuir a vida do jogador sempre que colidir com um obstáculo. O número máximo de vidas do jogador é 4.
 
