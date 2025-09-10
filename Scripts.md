@@ -748,6 +748,8 @@ public class FinalVideo : MonoBehaviour
 }
 
 ```
-Uma String com valor default de menu logo de início, na qual começamos o script dizendo que quando o ponto de loop seja chego (final do video) ele vai rodar a função `OnVideoEnd` que vai puxar a cena que está dentro da cenaMenu.
+
+- Uma String com valor default de menu logo de início, na qual começamos o script dizendo que quando o ponto de loop seja chego (final do video) ele vai rodar a função `OnVideoEnd` que vai puxar a cena que está dentro da cenaMenu.
+
 ---
 
